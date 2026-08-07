@@ -1,0 +1,16 @@
+# 추가분 - 현재 이 PC 에서 실제로 쓰고 있는 스택 기준
+docker.io/infiniflow/infinity:v0.7.0
+docker.io/pgsty/minio:RELEASE.2026-03-25T00-00-00Z
+docker.io/minio/minio:latest
+docker.io/minio/mc:latest
+
+# 자주 쓰는 언어 런타임 보강
+docker.io/library/rust:1-slim-bookworm
+docker.io/library/gradle:8-jdk21
+docker.io/library/openjdk:21-slim
+
+# 운영 보조
+docker.io/prom/blackbox-exporter:latest
+docker.io/library/telegraf:1.35-alpine
+docker.io/oliver006/redis_exporter:latest
+docker.io/prometheuscommunity/postgres-exporter:latest

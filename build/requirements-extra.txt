@@ -1,0 +1,125 @@
+# Python 추가 반입 목록 (2026-08-05)
+#
+# requirements-core.txt / requirements-ml.txt 에 없던 것만 모았다. 실행:
+#   .\03b-wheels-add.ps1
+#
+# 기준: "폐쇄망에서 개발을 시작하려는데 이게 없어서 막히는가".
+# 특히 앞의 두 묶음은 없으면 코드가 런타임에 죽거나 프로젝트 생성 자체가 안 된다.
+
+# --- 프로젝트 생성 / 의존성 관리 (npm 의 create-vite 에 해당) ---
+cookiecutter
+copier
+poetry
+pdm
+hatch
+pipx
+pip-tools
+nox
+
+# --- FastAPI 를 실제로 쓰면 바로 필요해지는 것 ---
+# python-multipart 가 없으면 파일 업로드/폼 라우트가 기동 시점에 예외로 죽고,
+# email-validator 가 없으면 pydantic 의 EmailStr 이 그 자리에서 실패한다.
+python-multipart
+email-validator
+sse-starlette
+# uvloop 은 Windows wheel 이 없다 (upstream 미지원). win-py312 타겟에서만 실패하는 게 정상이다.
+uvloop
+httptools
+watchfiles
+httpx-sse
+pyjwt
+python-jose
+passlib
+argon2-cffi
+authlib
+slowapi
+asgi-lifespan
+
+# --- Django 스택 ---
+djangorestframework
+django-cors-headers
+django-environ
+django-filter
+django-storages
+whitenoise
+celery
+kombu
+flower
+django-celery-beat
+django-celery-results
+
+# --- DB (비동기 드라이버가 통째로 빠져 있었다) ---
+asyncpg
+aiosqlite
+aiomysql
+motor
+sqlmodel
+duckdb
+pyodbc
+greenlet
+
+# --- 벡터 DB / 검색 클라이언트 (임베딩 스택은 있는데 저장소 클라이언트가 없다) ---
+chromadb
+qdrant-client
+pymilvus
+elasticsearch-dsl
+opensearch-py
+
+# --- 테스트 / 품질 ---
+pytest-django
+pytest-timeout
+pytest-randomly
+pytest-benchmark
+pytest-env
+hypothesis
+freezegun
+responses
+respx
+factory-boy
+time-machine
+bandit
+pip-audit
+types-requests
+types-pyyaml
+pandas-stubs
+
+# --- 문서 ---
+mkdocs
+mkdocs-material
+mkdocstrings
+sphinx
+sphinx-rtd-theme
+myst-parser
+
+# --- 데이터 앱 / 대시보드 ---
+streamlit
+gradio
+dash
+bokeh
+altair
+
+# --- 수치/영상 보강 ---
+numba
+cython
+h5py
+xarray
+imageio
+shapely
+pyproj
+
+# --- 운영 편의 ---
+jsonschema
+dynaconf
+deepdiff
+pendulum
+croniter
+questionary
+prompt-toolkit
+python-slugify
+validators
+filelock
+platformdirs
+requests-toolbelt
+tzlocal
+sqlparse
+pyinstaller

@@ -1,0 +1,103 @@
+# 폐쇄망 반입 대상 Docker 이미지 목록
+# '#' 주석, 빈 줄 무시. 원본 레지스트리 경로 그대로 적으면 된다.
+#   docker.io/*        -> docker-hosted (5001)
+#   mcr.microsoft.com/* -> mcr-hosted   (5002)
+#   ghcr.io/*          -> ghcr-hosted   (5003)
+#   quay.io/*          -> quay-hosted   (5004)
+
+# ---------- OS 베이스 ----------
+docker.io/library/alpine:3.22
+docker.io/library/alpine:3.21
+docker.io/library/alpine:latest
+docker.io/library/debian:12-slim
+docker.io/library/debian:12
+docker.io/library/ubuntu:24.04
+docker.io/library/ubuntu:22.04
+docker.io/rockylinux/rockylinux:9
+docker.io/rockylinux/rockylinux:10
+docker.io/library/busybox:latest
+
+# ---------- Python ----------
+docker.io/library/python:3.13-slim
+docker.io/library/python:3.12
+docker.io/library/python:3.12-slim
+docker.io/library/python:3.12-slim-bookworm
+docker.io/library/python:3.12-bookworm
+docker.io/library/python:3.11-slim
+
+# ---------- Node ----------
+docker.io/library/node:22
+docker.io/library/node:22-slim
+docker.io/library/node:22-alpine
+docker.io/library/node:22-bookworm-slim
+docker.io/library/node:20-alpine
+
+# ---------- JVM / Go ----------
+docker.io/library/eclipse-temurin:21-jdk
+docker.io/library/eclipse-temurin:21-jre
+docker.io/library/eclipse-temurin:17-jre
+docker.io/library/golang:1.24-bookworm
+docker.io/library/maven:3.9-eclipse-temurin-21
+
+# ---------- 웹 / 프록시 ----------
+docker.io/library/nginx:1.28
+docker.io/library/nginx:alpine
+docker.io/library/nginx:1.28-alpine
+docker.io/library/httpd:2.4-alpine
+docker.io/library/traefik:v3.3
+docker.io/library/haproxy:3.1-alpine
+
+# ---------- 데이터스토어 ----------
+docker.io/library/postgres:17
+docker.io/library/postgres:17-alpine
+docker.io/library/postgres:16-alpine
+docker.io/library/redis:8
+docker.io/library/redis:7-alpine
+docker.io/valkey/valkey:8
+docker.io/library/mysql:8
+docker.io/library/mariadb:11
+docker.io/library/mongo:8
+
+# ---------- 메시징 ----------
+docker.io/library/rabbitmq:4-management
+docker.io/library/nats:2.10-alpine
+docker.io/library/nats:2.11-alpine
+
+# ---------- 관측 / 운영 ----------
+docker.io/prom/prometheus:latest
+docker.io/prom/node-exporter:latest
+docker.io/prom/alertmanager:latest
+docker.io/grafana/grafana:latest
+docker.io/grafana/loki:latest
+docker.io/grafana/promtail:latest
+
+# ---------- 개발 인프라 ----------
+docker.io/sonatype/nexus3:3.94.1
+docker.io/library/registry:2
+docker.io/library/docker:27-cli
+docker.io/portainer/portainer-ce:latest
+
+# ---------- 진단 도구 ----------
+docker.io/curlimages/curl:latest
+docker.io/nicolaka/netshoot:latest
+docker.io/alpine/git:latest
+
+# ---------- .NET (mcr.microsoft.com) ----------
+mcr.microsoft.com/dotnet/sdk:10.0
+mcr.microsoft.com/dotnet/aspnet:10.0
+mcr.microsoft.com/dotnet/runtime:10.0
+mcr.microsoft.com/dotnet/runtime-deps:10.0
+mcr.microsoft.com/dotnet/sdk:9.0
+mcr.microsoft.com/dotnet/aspnet:9.0
+mcr.microsoft.com/dotnet/runtime:9.0
+mcr.microsoft.com/dotnet/runtime-deps:9.0
+mcr.microsoft.com/dotnet/sdk:8.0
+mcr.microsoft.com/dotnet/aspnet:8.0
+mcr.microsoft.com/mssql/server:2022-latest
+mcr.microsoft.com/powershell:latest
+
+# ---------- GHCR ----------
+ghcr.io/huggingface/text-embeddings-inference:cpu-1.9
+
+mcr.microsoft.com/dotnet/runtime:8.0
+mcr.microsoft.com/dotnet/runtime-deps:8.0

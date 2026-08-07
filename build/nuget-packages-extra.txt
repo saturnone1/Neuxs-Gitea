@@ -1,0 +1,98 @@
+# NuGet 추가 반입 목록 (2026-08-05)
+#
+# nuget-packages.txt 에 없던 것만 모았다. 실행:
+#   .\05c-nuget-add.ps1 -Tfm net10.0
+#   .\05c-nuget-add.ps1 -Tfm net8.0
+#
+# 맨 위 묶음은 `dotnet new` 가 만들어 주는 프로젝트가 그대로 참조하는 것들이다.
+# 없으면 스캐폴딩 직후 dotnet restore 가 NU1101/NU1102 로 죽는다.
+# (SDK 10.0.302 의 템플릿 실물에서 PackageReference 를 뽑아 대조한 결과다.)
+
+# --- dotnet new 템플릿이 참조하는데 저장소에 없던 것 ---
+Microsoft.AspNetCore.OpenApi                          # dotnet new webapi
+Microsoft.AspNetCore.Components.WebAssembly           # dotnet new blazorwasm
+Microsoft.AspNetCore.Components.WebAssembly.DevServer # dotnet new blazorwasm
+Microsoft.AspNetCore.Components.Web                   # dotnet new razorclasslib
+Microsoft.AspNetCore.SpaProxy                         # dotnet new angular / react
+MSTest                                                # dotnet new mstest
+NUnit.Analyzers                                       # dotnet new nunit
+
+# --- 웹 API 인증/문서화 ---
+Microsoft.AspNetCore.Authentication.JwtBearer
+Microsoft.AspNetCore.Authentication.OpenIdConnect
+System.IdentityModel.Tokens.Jwt
+Microsoft.IdentityModel.Protocols.OpenIdConnect
+Microsoft.AspNetCore.Mvc.NewtonsoftJson
+Microsoft.AspNetCore.SignalR.Client
+Scalar.AspNetCore
+Asp.Versioning.Mvc
+Asp.Versioning.Mvc.ApiExplorer
+
+# --- 구성 / 회복탄력성 / 헬스체크 ---
+Microsoft.Extensions.Configuration.Binder
+Microsoft.Extensions.Configuration.UserSecrets
+Microsoft.Extensions.Options.ConfigurationExtensions
+Microsoft.Extensions.Http.Resilience
+Microsoft.Extensions.Resilience
+Microsoft.Extensions.Diagnostics.HealthChecks
+Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore
+AspNetCore.HealthChecks.UI.Client
+Scrutor
+
+# --- 데이터 접근 ---
+Microsoft.EntityFrameworkCore.InMemory
+Microsoft.EntityFrameworkCore.Relational
+Microsoft.EntityFrameworkCore.Proxies
+Microsoft.Data.Sqlite
+Pomelo.EntityFrameworkCore.MySql
+EFCore.NamingConventions
+MongoDB.Driver
+Confluent.Kafka
+LinqKit
+System.Linq.Async
+
+# --- 인증/신원 ---
+Microsoft.AspNetCore.Identity.EntityFrameworkCore
+Microsoft.AspNetCore.Components.Authorization
+Microsoft.AspNetCore.Components.QuickGrid
+
+# --- 테스트 (기존 목록의 두 축이 유료화됐다) ---
+# FluentAssertions 는 8.x 부터, AutoMapper 는 15.x 부터 상용 라이선스다.
+# 사내 사용이면 대체재를 같이 두는 편이 안전하다.
+xunit.v3
+xunit.v3.assert
+Shouldly
+AwesomeAssertions
+Riok.Mapperly
+Mapster
+Testcontainers
+Testcontainers.PostgreSql
+Testcontainers.Redis
+Microsoft.AspNetCore.Mvc.Testing
+Verify.Xunit
+Microsoft.Playwright
+
+# --- 로깅 / 관측 ---
+Serilog.Sinks.Seq
+Serilog.Enrichers.Environment
+Serilog.Enrichers.Thread
+Serilog.Expressions
+OpenTelemetry.Instrumentation.Http
+OpenTelemetry.Instrumentation.Runtime
+OpenTelemetry.Instrumentation.SqlClient
+OpenTelemetry.Exporter.Console
+# OpenTelemetry.Exporter.Prometheus.AspNetCore 는 아직 정식 릴리스가 없어 제외한다
+# (prerelease 만 존재). 프로메테우스 노출은 기존 반입분의 prometheus-net.AspNetCore 로 한다.
+
+# --- 백그라운드 작업 / 통합 ---
+Hangfire.AspNetCore
+Hangfire.PostgreSql
+Quartz.Extensions.Hosting
+MassTransit.RabbitMQ
+FluentValidation.DependencyInjectionExtensions
+
+# --- 유틸 ---
+Microsoft.Extensions.FileProviders.Physical
+DotNetEnv
+Ardalis.GuardClauses
+NodaTime
