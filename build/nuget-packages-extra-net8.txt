@@ -1,0 +1,25 @@
+# net8.0 프로젝트용으로 8.x 계열을 따로 받아야 하는 패키지들.
+#
+# nuget-packages-extra.txt 를 -Tfm net8.0 으로 돌리면 이 15개가 NU1202 로 떨어진다.
+# Version="*" 가 10.x 를 물어오는데 Microsoft.AspNetCore.* / EF Core 10.x 는
+# net10.0 전용이기 때문이다. 버전대를 좁혀서 다시 받는다:
+#
+#   .\05c-nuget-add.ps1 -Tfm net8.0 -VersionSpec '8.*' -ListFile .\nuget-packages-extra-net8.txt
+#
+# net8.0 을 안 쓰는 팀이면 이 파일은 건너뛰어도 된다.
+
+Microsoft.AspNetCore.Authentication.JwtBearer
+Microsoft.AspNetCore.Authentication.OpenIdConnect
+Microsoft.AspNetCore.Components.Authorization
+Microsoft.AspNetCore.Components.Web
+Microsoft.AspNetCore.Components.WebAssembly
+Microsoft.AspNetCore.Identity.EntityFrameworkCore
+Microsoft.AspNetCore.Mvc.NewtonsoftJson
+Microsoft.AspNetCore.Mvc.Testing
+Microsoft.EntityFrameworkCore.InMemory
+Microsoft.EntityFrameworkCore.Proxies
+Microsoft.EntityFrameworkCore.Relational
+Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore
+Asp.Versioning.Mvc
+Asp.Versioning.Mvc.ApiExplorer
+EFCore.NamingConventions

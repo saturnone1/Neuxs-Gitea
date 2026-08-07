@@ -1,0 +1,56 @@
+name: nexus
+
+services:
+  nexus:
+    image: sonatype/nexus3:3.94.1
+    container_name: nexus
+    restart: unless-stopped
+
+    # Nexus 는 정상 종료에 30~60초가 걸린다. docker 기본 타임아웃 10초로는
+    # SIGKILL 이 날아가 H2 데이터베이스가 flush 되지 않은 채 죽고,
+    # 그 상태로 백업하면 저장소가 통째로 깨진다. 절대 줄이지 말 것.
+    stop_grace_period: 180s
+
+    environment:
+      # 힙/메모리. 폐쇄망 서버 사양에 맞춰 조정 가능.
+      INSTALL4J_ADD_VM_PARAMS: >-
+        -Xms2703m -Xmx2703m
+        -XX:MaxDirectMemorySize=2703m
+        -Djava.util.prefs.userRoot=/nexus-data/javaprefs
+
+    ports:
+      # 웹 관리 화면 (+ path 방식 docker 라우팅)
+      - "${NEXUS_UI_PORT:-18081}:8081"
+
+      # docker 커넥터 (저장소별 전용 포트)
+      - "5000:5000"   # docker-group  : Docker Hub 미러  (daemon.json registry-mirrors 대상)
+      - "5001:5001"   # docker-hosted : 사내 이미지 push 대상
+      - "5002:5002"   # mcr-hosted    : mcr.microsoft.com
+      - "5003:5003"   # ghcr-hosted   : ghcr.io
+      - "5004:5004"   # quay-hosted   : quay.io
+
+    volumes:
+      - ./nexus-data:/nexus-data
+
+    healthcheck:
+      test: ["CMD", "sh", "-c", "curl -sf http://localhost:8081/service/rest/v1/status || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 20
+      start_period: 180s
+
+  # Host 헤더로 원본 레지스트리 이름을 구분해 Nexus 커넥터로 넘겨준다.
+  # 클라이언트 hosts 파일에서 mcr.microsoft.com / ghcr.io / quay.io 를
+  # 이 서버 IP 로 돌려두면 `docker pull mcr.microsoft.com/dotnet/sdk:10.0` 이
+  # 원본 명령 그대로 동작한다.
+  registry-router:
+    image: nginx:1.28-alpine
+    container_name: nexus-registry-router
+    restart: unless-stopped
+    depends_on:
+      - nexus
+    ports:
+      - "${ROUTER_PORT:-80}:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro

@@ -1,0 +1,80 @@
+# React / Vite 추가 반입 목록 (2026-08-05)
+#
+# 기존 npm-packages.txt 에 없던 것만 모았다. 실행:
+#   .\04c-npm-add.ps1
+#
+# 버전이 붙은 항목은 "폐쇄망에 이미 있는 버전으로는 안 되는" 것들이다.
+# create-vite 9.1.2 의 template-react-ts 가 요구하는 범위를 실물로 확인해서 넣었다.
+
+# --- create-vite 스캐폴딩에 반드시 필요 ---
+create-vite
+@vitejs/plugin-react
+@types/react
+@types/react-dom
+oxlint
+# 템플릿이 typescript ~6.0.2 를 요구한다. 보유분 7.0.2 는 범위 밖이라 ETARGET 이 난다.
+typescript@6.0.3
+# 템플릿이 @types/node ^24.13.3 을 요구한다. 보유분 26.1.2 / 10.17.60 둘 다 범위 밖.
+@types/node@24.13.3
+# 템플릿에서는 빠졌지만 기존 프로젝트가 아직 많이 쓴다 (@swc/core 플랫폼 바이너리로 용량이 큼)
+@vitejs/plugin-react-swc
+
+# --- eslint 를 계속 쓸 경우 (템플릿 기본 린터는 oxlint 로 바뀌었다) ---
+@eslint/js
+globals
+typescript-eslint
+eslint-plugin-react-hooks
+eslint-plugin-react-refresh
+
+# --- Tailwind v4 실사용 (tailwindcss 단독으로는 빌드가 안 된다) ---
+@tailwindcss/vite
+@tailwindcss/postcss
+
+# --- 라우팅 / 서버상태 / 전역상태 / 폼 ---
+react-router
+react-router-dom
+@tanstack/react-query
+@tanstack/react-query-devtools
+swr
+zustand
+@reduxjs/toolkit
+react-redux
+immer
+react-hook-form
+@hookform/resolvers
+
+# --- shadcn/ui 계열 스타일 유틸 (clsx, zod 는 보유) ---
+tailwind-merge
+class-variance-authority
+lucide-react
+
+# --- 테스트 (vitest 는 있지만 DOM 환경도 렌더러도 없다) ---
+@testing-library/react
+@testing-library/dom
+@testing-library/jest-dom
+@testing-library/user-event
+jsdom
+happy-dom
+@vitest/ui
+@vitest/coverage-v8
+msw
+
+# --- UI 킷 ---
+@mui/material
+@mui/icons-material
+@emotion/react
+@emotion/styled
+antd
+
+# --- 차트 / 애니메이션 / 국제화 ---
+recharts
+motion
+framer-motion
+i18next
+react-i18next
+i18next-browser-languagedetector
+
+# --- vite 플러그인 ---
+vite-plugin-svgr
+vite-tsconfig-paths
+@vitejs/plugin-legacy

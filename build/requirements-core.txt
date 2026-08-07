@@ -1,0 +1,150 @@
+# 폐쇄망 pypi-hosted 적재용 상위 패키지 목록 (의존성은 pip 가 알아서 끌어온다)
+# 버전을 고정하지 않아 최신 릴리스와 그 의존성 전체가 받아진다.
+
+# --- 빌드/패키징 기본기 ---
+pip
+setuptools
+wheel
+build
+twine
+virtualenv
+uv
+packaging
+hatchling
+flit-core
+
+# --- 수치/데이터 ---
+numpy
+pandas
+scipy
+polars
+pyarrow
+openpyxl
+xlsxwriter
+xlrd
+tabulate
+
+# --- 시각화 ---
+matplotlib
+seaborn
+plotly
+pillow
+
+# --- 머신러닝 (torch 계열 제외) ---
+scikit-learn
+statsmodels
+sympy
+networkx
+joblib
+threadpoolctl
+
+# --- 문서/파싱 ---
+beautifulsoup4
+lxml
+html5lib
+markdown
+markdownify
+pypdf
+pdfplumber
+pdfminer.six
+python-docx
+python-pptx
+openpyxl
+chardet
+charset-normalizer
+ftfy
+regex
+
+# --- 웹 프레임워크 / HTTP ---
+fastapi
+uvicorn
+starlette
+pydantic
+pydantic-settings
+httpx
+requests
+urllib3
+aiohttp
+websockets
+flask
+django
+gunicorn
+jinja2
+werkzeug
+itsdangerous
+
+# --- DB / 스토리지 ---
+sqlalchemy
+alembic
+psycopg2-binary
+psycopg
+pymysql
+redis
+pymongo
+elasticsearch
+minio
+boto3
+
+# --- 인프라 / 운영 ---
+docker
+kubernetes
+paramiko
+pyyaml
+python-dotenv
+click
+typer
+rich
+tqdm
+loguru
+structlog
+psutil
+watchdog
+schedule
+apscheduler
+
+# --- gRPC / 직렬화 ---
+protobuf
+grpcio
+grpcio-tools
+grpcio-health-checking
+grpcio-reflection
+msgpack
+orjson
+ujson
+
+# --- 테스트 / 품질 ---
+pytest
+pytest-cov
+pytest-asyncio
+pytest-mock
+pytest-xdist
+tox
+black
+ruff
+mypy
+isort
+flake8
+pylint
+pre-commit
+coverage
+
+# --- 노트북 ---
+jupyterlab
+notebook
+ipykernel
+ipython
+ipywidgets
+nbconvert
+
+# --- 기타 자주 쓰는 것 ---
+python-dateutil
+pytz
+tzdata
+attrs
+cattrs
+more-itertools
+cachetools
+tenacity
+retrying
+humanize
+faker

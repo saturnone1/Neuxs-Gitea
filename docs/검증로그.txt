@@ -1,0 +1,39 @@
+=== 0. nginx Host 라우터 ===
+[ OK ] nginx 라우터 기동 - ip=172.19.0.3
+[ OK ] 라우터 헬스체크 - http=200
+[ OK ] Host 분기: mcr.microsoft.com
+[ OK ] Host 분기: ghcr.io
+[ OK ] Host 분기: quay.io
+
+=== 1. Docker (격리 데몬 / 업스트림 차단) ===
+[ OK ] dind 데몬 기동
+[ OK ] registry-mirrors 적용 - ["http://nexus:5000/"]
+[ OK ] docker pull alpine:3.22
+[ OK ] docker pull redis:8
+[ OK ] docker pull python:3.12-slim
+[ OK ] docker pull nginx:alpine
+[ OK ] docker pull postgres:17-alpine
+[ OK ] docker pull mcr.microsoft.com/dotnet/runtime:8.0
+[ OK ] docker pull mcr.microsoft.com/dotnet/sdk:8.0
+[ OK ] docker pull ghcr.io/huggingface/text-embeddings-inference:cpu-1.9
+[ OK ] 미반입 이미지는 실패해야 정상 (jenkins/jenkins:lts)
+
+=== 2. pip (업스트림 차단) ===
+[ OK ] pip install requests
+[ OK ] pip install matplotlib
+[ OK ] pip install fastapi
+[ OK ] pip install pandas
+[ OK ] pip install scikit-learn
+
+=== 3. npm (업스트림 차단) ===
+[ OK ] npm install express
+[ OK ] npm install typescript
+[ OK ] npm install axios
+[ OK ] npm install vite
+
+=== 4. NuGet (업스트림 차단) ===
+[ OK ] dotnet add package Newtonsoft.Json
+[ OK ] dotnet add package Serilog
+[ OK ] dotnet add package Dapper
+
+=== 결과: 성공 28 / 실패 0 ===

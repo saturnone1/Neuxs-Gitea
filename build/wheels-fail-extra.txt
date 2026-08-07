@@ -1,0 +1,1 @@
+win-py312	uvloop :: ERROR: No matching distribution found for uvloop

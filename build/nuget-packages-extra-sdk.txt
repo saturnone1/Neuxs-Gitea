@@ -1,0 +1,21 @@
+# SDK 가 restore 중에 "알아서" 끌어오는 암묵 참조 패키지들.
+#
+# csproj 어디에도 안 적혀 있어서 목록만 봐서는 절대 안 보인다. 그런데 없으면
+# 폐쇄망에서 아래가 통째로 막힌다 (13-verify-dotnet-set.ps1 로 잡은 실제 실패다):
+#
+#   dotnet new blazor      -> NU1101 Microsoft.AspNetCore.App.Internal.Assets
+#   dotnet new blazorwasm  -> NU1101 Microsoft.NET.ILLink.Tasks
+#                             NU1102 Microsoft.NET.Sdk.WebAssembly.Pack (>= 10.0.10)
+#
+# 버전은 설치된 SDK 와 짝이 맞아야 하므로 버전대를 좁혀서 받는다:
+#   .\05c-nuget-add.ps1 -Tfm net10.0 -VersionSpec '10.*' -ListFile .\nuget-packages-extra-sdk.txt
+#
+# SDK 를 올리면 이 세 개도 그 버전대로 다시 받아야 한다.
+
+Microsoft.AspNetCore.App.Internal.Assets
+Microsoft.NET.ILLink.Tasks
+Microsoft.NET.Sdk.WebAssembly.Pack
+# Blazor WebAssembly 의 런타임 팩. 보통 wasm-tools 워크로드가 제공하는데,
+# 워크로드가 없는 PC 에서는 restore 가 NuGet 에서 이걸 찾는다.
+# (AOT 컴파일까지 하려면 wasm-tools 워크로드 자체를 별도로 반입해야 한다.)
+Microsoft.NETCore.App.Runtime.Mono.browser-wasm

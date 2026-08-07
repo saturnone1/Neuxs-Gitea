@@ -1,0 +1,26 @@
+# ML/LLM 계열. torch 는 nvidia-* 의존성까지 합쳐 수 GB 라 별도 패스로 분리했다.
+torch
+torchvision
+torchaudio
+transformers
+sentence-transformers
+tokenizers
+safetensors
+huggingface-hub
+accelerate
+datasets
+evaluate
+onnx
+onnxruntime
+opencv-python-headless
+scikit-image
+timm
+einops
+faiss-cpu
+rank-bm25
+langchain
+langchain-core
+langchain-community
+openai
+anthropic
+tiktoken
