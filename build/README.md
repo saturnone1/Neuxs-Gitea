@@ -37,9 +37,15 @@ Nexus 주소는 기본 `http://localhost:18081` 이며 `nx.ps1` 안에서 바꿉
 | npm | `npm-packages-react.txt` | `.\04c-npm-add.ps1` | `D:\nexus-build\npm-react` |
 | Python | `requirements-extra.txt` | `.\03b-wheels-add.ps1` | `D:\nexus-build\wheels-extra\new` |
 | NuGet | `nuget-packages-extra.txt` | `.\05c-nuget-add.ps1 -Tfm net10.0` | `D:\nexus-build\nuget-extra-new` |
+| NuGet (net9) | `nuget-packages-extra-net9.txt` | `.\05c-nuget-add.ps1 -Tfm net9.0 -VersionSpec '9.*' -OutDir D:\nexus-build-net9\nuget-extra -HaveDir D:\nexus-build` | `D:\nexus-build-net9\nuget-extra-new` |
 
 업로드는 `upload.ps1 -NexusUrl http://<폐쇄망IP>:18081 ...` 로 대상을 지정합니다.
-자세한 절차는 [../docs/추가반입-2026-08-05.md](../docs/추가반입-2026-08-05.md).
+자세한 절차는 [../docs/추가반입-2026-08-05.md](../docs/추가반입-2026-08-05.md),
+net9 계열은 [../docs/추가반입-2026-08-08.md](../docs/추가반입-2026-08-08.md).
+
+**TFM 마다 따로 받아야 합니다.** `Microsoft.AspNetCore.*` 와 EF Core 는 런타임
+메이저에 버전이 묶여 있어서, 8.x/10.x 만 있는 상태로 net9.0 프로젝트를 빌드하면
+NU1202 로 떨어집니다. 새 TFM 을 쓰기 시작하면 그 계열을 통째로 한 번 더 받으세요.
 
 ### 꼭 지킬 두 가지
 
