@@ -1,0 +1,49 @@
+# net9.0 프로젝트용으로 9.x 계열을 따로 받아야 하는 패키지들.
+#
+# 반입본에는 8.x 와 10.x 만 있고 9.x 가 통째로 빠져 있었다. Microsoft.AspNetCore.*
+# 와 EF Core 는 런타임 메이저에 버전이 묶여 있어서, net9.0 프로젝트가 이 계열을
+# 참조하는 순간 폐쇄망에서 NU1202 로 떨어진다. 실제로 겪은 증상:
+#
+#   Microsoft.AspNetCore.OpenApi 는 10.0.10 만 있는데 프로젝트는 net9.0 타깃
+#   -> 버전 불일치. 패키지를 빼면 빌드는 되지만 OpenAPI 문서 생성이 사라진다.
+#
+# 실행:
+#   .\05c-nuget-add.ps1 -Tfm net9.0 -VersionSpec '9.*' -ListFile .\nuget-packages-extra-net9.txt
+#
+# Asp.Versioning.* 는 여기 없다. 9.x 릴리스가 없고 기존 8.x 가 net9.0 에서
+# 그대로 동작하므로 다시 받을 필요가 없다.
+
+Microsoft.AspNetCore.OpenApi
+Microsoft.AspNetCore.Authentication.JwtBearer
+Microsoft.AspNetCore.Authentication.OpenIdConnect
+Microsoft.AspNetCore.Components.Authorization
+Microsoft.AspNetCore.Components.QuickGrid
+Microsoft.AspNetCore.Components.Web
+Microsoft.AspNetCore.Components.WebAssembly
+Microsoft.AspNetCore.Components.WebAssembly.DevServer
+Microsoft.AspNetCore.Identity.EntityFrameworkCore
+Microsoft.AspNetCore.Mvc.NewtonsoftJson
+Microsoft.AspNetCore.Mvc.Testing
+Microsoft.AspNetCore.SignalR.Client
+Microsoft.AspNetCore.SpaProxy
+Microsoft.EntityFrameworkCore
+Microsoft.EntityFrameworkCore.Design
+Microsoft.EntityFrameworkCore.InMemory
+Microsoft.EntityFrameworkCore.Proxies
+Microsoft.EntityFrameworkCore.Relational
+Microsoft.EntityFrameworkCore.SqlServer
+Microsoft.EntityFrameworkCore.Sqlite
+Microsoft.EntityFrameworkCore.Tools
+Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore
+EFCore.NamingConventions
+
+# SDK 암묵 참조. net9.0 스캐폴딩(dotnet new blazor / blazorwasm)이 restore 중에
+# 알아서 끌어온다. 자세한 배경은 nuget-packages-extra-sdk.txt 참고.
+Microsoft.AspNetCore.App.Internal.Assets
+Microsoft.NET.ILLink.Tasks
+Microsoft.NET.Sdk.WebAssembly.Pack
+# 이 줄은 NU1213 으로 실패하는 것이 정상이다. 런타임 팩(DotnetPlatform 형식)이라
+# 일반 PackageReference 로는 받아지지 않는다. 목록에 남겨두는 이유는, 위의
+# Components.WebAssembly / WebAssembly.Pack 이 의존성으로 끌어와서 결과 폴더에는
+# 정상적으로 들어오기 때문이다. 수집 후 nupkg 존재를 확인하면 된다.
+Microsoft.NETCore.App.Runtime.Mono.browser-wasm

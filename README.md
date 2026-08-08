@@ -170,6 +170,7 @@ nexus-airgap-export/
 | [docs/검증결과.csv](docs/검증결과.csv), [docs/검증로그.txt](docs/검증로그.txt) | Raw records for the 28 checks above |
 | [docs/재점검로그-2026-08-04.md](docs/재점검로그-2026-08-04.md) | Re-verification of payload, hosted dependencies and restore tooling after a forced shutdown |
 | [docs/추가반입-2026-08-05.md](docs/추가반입-2026-08-05.md) | Adding React (create-vite), Python and .NET packages, and the defects found doing so |
+| [docs/추가반입-2026-08-08.md](docs/추가반입-2026-08-08.md) | Adding the .NET 9 (net9.0) NuGet set — the bundle previously held only 8.x and 10.x |
 | [build/README.md](build/README.md) | How to add more packages from an online machine |
 
 ---
