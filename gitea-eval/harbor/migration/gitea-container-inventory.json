@@ -1,0 +1,512 @@
+[
+  {
+    "Name": "ci-rocky10",
+    "Tag": "2026.08",
+    "PackageId": 3229,
+    "CreatedAt": "2026-08-12T13:05:26Z"
+  },
+  {
+    "Name": "ci-rocky9",
+    "Tag": "2026.08",
+    "PackageId": 3230,
+    "CreatedAt": "2026-08-12T13:17:15Z"
+  },
+  {
+    "Name": "docker.io/alpine/git",
+    "Tag": "latest",
+    "PackageId": 2309,
+    "CreatedAt": "2026-08-12T10:05:50Z"
+  },
+  {
+    "Name": "docker.io/curlimages/curl",
+    "Tag": "latest",
+    "PackageId": 2305,
+    "CreatedAt": "2026-08-12T10:05:28Z"
+  },
+  {
+    "Name": "docker.io/grafana/grafana",
+    "Tag": "latest",
+    "PackageId": 2291,
+    "CreatedAt": "2026-08-12T10:04:43Z"
+  },
+  {
+    "Name": "docker.io/grafana/loki",
+    "Tag": "latest",
+    "PackageId": 2293,
+    "CreatedAt": "2026-08-12T10:04:52Z"
+  },
+  {
+    "Name": "docker.io/grafana/promtail",
+    "Tag": "latest",
+    "PackageId": 2295,
+    "CreatedAt": "2026-08-12T10:04:59Z"
+  },
+  {
+    "Name": "docker.io/infiniflow/infinity",
+    "Tag": "v0.7.0",
+    "PackageId": 2311,
+    "CreatedAt": "2026-08-12T10:06:05Z"
+  },
+  {
+    "Name": "docker.io/library/alpine",
+    "Tag": "3.21",
+    "PackageId": 2222,
+    "CreatedAt": "2026-08-12T09:56:10Z"
+  },
+  {
+    "Name": "docker.io/library/alpine",
+    "Tag": "3.22",
+    "PackageId": 7,
+    "CreatedAt": "2026-08-12T08:58:21Z"
+  },
+  {
+    "Name": "docker.io/library/alpine",
+    "Tag": "latest",
+    "PackageId": 2223,
+    "CreatedAt": "2026-08-12T09:56:13Z"
+  },
+  {
+    "Name": "docker.io/library/busybox",
+    "Tag": "latest",
+    "PackageId": 2221,
+    "CreatedAt": "2026-08-12T09:56:07Z"
+  },
+  {
+    "Name": "docker.io/library/debian",
+    "Tag": "12",
+    "PackageId": 2226,
+    "CreatedAt": "2026-08-12T09:56:24Z"
+  },
+  {
+    "Name": "docker.io/library/debian",
+    "Tag": "12-slim",
+    "PackageId": 2225,
+    "CreatedAt": "2026-08-12T09:56:17Z"
+  },
+  {
+    "Name": "docker.io/library/docker",
+    "Tag": "27-cli",
+    "PackageId": 2301,
+    "CreatedAt": "2026-08-12T10:05:19Z"
+  },
+  {
+    "Name": "docker.io/library/eclipse-temurin",
+    "Tag": "17-jre",
+    "PackageId": 2249,
+    "CreatedAt": "2026-08-12T10:01:08Z"
+  },
+  {
+    "Name": "docker.io/library/eclipse-temurin",
+    "Tag": "21-jdk",
+    "PackageId": 2247,
+    "CreatedAt": "2026-08-12T10:00:52Z"
+  },
+  {
+    "Name": "docker.io/library/eclipse-temurin",
+    "Tag": "21-jre",
+    "PackageId": 2248,
+    "CreatedAt": "2026-08-12T10:01:00Z"
+  },
+  {
+    "Name": "docker.io/library/golang",
+    "Tag": "1.24-bookworm",
+    "PackageId": 2251,
+    "CreatedAt": "2026-08-12T10:01:25Z"
+  },
+  {
+    "Name": "docker.io/library/gradle",
+    "Tag": "8-jdk21",
+    "PackageId": 2321,
+    "CreatedAt": "2026-08-12T10:06:57Z"
+  },
+  {
+    "Name": "docker.io/library/haproxy",
+    "Tag": "3.1-alpine",
+    "PackageId": 2263,
+    "CreatedAt": "2026-08-12T10:02:14Z"
+  },
+  {
+    "Name": "docker.io/library/httpd",
+    "Tag": "2.4-alpine",
+    "PackageId": 2259,
+    "CreatedAt": "2026-08-12T10:02:02Z"
+  },
+  {
+    "Name": "docker.io/library/mariadb",
+    "Tag": "11",
+    "PackageId": 2276,
+    "CreatedAt": "2026-08-12T10:03:24Z"
+  },
+  {
+    "Name": "docker.io/library/maven",
+    "Tag": "3.9-eclipse-temurin-21",
+    "PackageId": 2253,
+    "CreatedAt": "2026-08-12T10:01:40Z"
+  },
+  {
+    "Name": "docker.io/library/mongo",
+    "Tag": "8",
+    "PackageId": 2278,
+    "CreatedAt": "2026-08-12T10:03:45Z"
+  },
+  {
+    "Name": "docker.io/library/mysql",
+    "Tag": "8",
+    "PackageId": 2274,
+    "CreatedAt": "2026-08-12T10:03:15Z"
+  },
+  {
+    "Name": "docker.io/library/nats",
+    "Tag": "2.10-alpine",
+    "PackageId": 2282,
+    "CreatedAt": "2026-08-12T10:03:58Z"
+  },
+  {
+    "Name": "docker.io/library/nats",
+    "Tag": "2.11-alpine",
+    "PackageId": 2283,
+    "CreatedAt": "2026-08-12T10:04:02Z"
+  },
+  {
+    "Name": "docker.io/library/nginx",
+    "Tag": "1.28",
+    "PackageId": 2255,
+    "CreatedAt": "2026-08-12T10:01:48Z"
+  },
+  {
+    "Name": "docker.io/library/nginx",
+    "Tag": "1.28-alpine",
+    "PackageId": 2257,
+    "CreatedAt": "2026-08-12T10:01:57Z"
+  },
+  {
+    "Name": "docker.io/library/nginx",
+    "Tag": "alpine",
+    "PackageId": 2256,
+    "CreatedAt": "2026-08-12T10:01:53Z"
+  },
+  {
+    "Name": "docker.io/library/node",
+    "Tag": "20-alpine",
+    "PackageId": 2245,
+    "CreatedAt": "2026-08-12T10:00:40Z"
+  },
+  {
+    "Name": "docker.io/library/node",
+    "Tag": "22",
+    "PackageId": 2241,
+    "CreatedAt": "2026-08-12T10:00:13Z"
+  },
+  {
+    "Name": "docker.io/library/node",
+    "Tag": "22-alpine",
+    "PackageId": 2243,
+    "CreatedAt": "2026-08-12T10:00:28Z"
+  },
+  {
+    "Name": "docker.io/library/node",
+    "Tag": "22-bookworm-slim",
+    "PackageId": 2244,
+    "CreatedAt": "2026-08-12T10:00:33Z"
+  },
+  {
+    "Name": "docker.io/library/node",
+    "Tag": "22-slim",
+    "PackageId": 2242,
+    "CreatedAt": "2026-08-12T10:00:22Z"
+  },
+  {
+    "Name": "docker.io/library/postgres",
+    "Tag": "16-alpine",
+    "PackageId": 2267,
+    "CreatedAt": "2026-08-12T10:02:45Z"
+  },
+  {
+    "Name": "docker.io/library/postgres",
+    "Tag": "17",
+    "PackageId": 2265,
+    "CreatedAt": "2026-08-12T10:02:26Z"
+  },
+  {
+    "Name": "docker.io/library/postgres",
+    "Tag": "17-alpine",
+    "PackageId": 2266,
+    "CreatedAt": "2026-08-12T10:02:36Z"
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.11-slim",
+    "PackageId": 2239,
+    "CreatedAt": "2026-08-12T09:59:58Z"
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.12",
+    "PackageId": 2235,
+    "CreatedAt": "2026-08-12T09:57:23Z"
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.12-bookworm",
+    "PackageId": 2238,
+    "CreatedAt": "2026-08-12T09:57:55Z"
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.12-slim",
+    "PackageId": 2236,
+    "CreatedAt": "2026-08-12T09:57:30Z"
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.12-slim-bookworm",
+    "PackageId": 2237,
+    "CreatedAt": "2026-08-12T09:57:35Z"
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.13-slim",
+    "PackageId": 2234,
+    "CreatedAt": "2026-08-12T09:57:00Z"
+  },
+  {
+    "Name": "docker.io/library/rabbitmq",
+    "Tag": "4-management",
+    "PackageId": 2280,
+    "CreatedAt": "2026-08-12T10:03:54Z"
+  },
+  {
+    "Name": "docker.io/library/redis",
+    "Tag": "7-alpine",
+    "PackageId": 2270,
+    "CreatedAt": "2026-08-12T10:02:55Z"
+  },
+  {
+    "Name": "docker.io/library/redis",
+    "Tag": "8",
+    "PackageId": 2269,
+    "CreatedAt": "2026-08-12T10:02:51Z"
+  },
+  {
+    "Name": "docker.io/library/registry",
+    "Tag": "2",
+    "PackageId": 2299,
+    "CreatedAt": "2026-08-12T10:05:12Z"
+  },
+  {
+    "Name": "docker.io/library/rust",
+    "Tag": "1-slim-bookworm",
+    "PackageId": 2319,
+    "CreatedAt": "2026-08-12T10:06:43Z"
+  },
+  {
+    "Name": "docker.io/library/telegraf",
+    "Tag": "1.35-alpine",
+    "PackageId": 2325,
+    "CreatedAt": "2026-08-12T10:07:10Z"
+  },
+  {
+    "Name": "docker.io/library/traefik",
+    "Tag": "v3.3",
+    "PackageId": 2261,
+    "CreatedAt": "2026-08-12T10:02:09Z"
+  },
+  {
+    "Name": "docker.io/library/ubuntu",
+    "Tag": "22.04",
+    "PackageId": 2229,
+    "CreatedAt": "2026-08-12T09:56:34Z"
+  },
+  {
+    "Name": "docker.io/library/ubuntu",
+    "Tag": "24.04",
+    "PackageId": 2228,
+    "CreatedAt": "2026-08-12T09:56:29Z"
+  },
+  {
+    "Name": "docker.io/minio/mc",
+    "Tag": "latest",
+    "PackageId": 2317,
+    "CreatedAt": "2026-08-12T10:06:23Z"
+  },
+  {
+    "Name": "docker.io/minio/minio",
+    "Tag": "latest",
+    "PackageId": 2315,
+    "CreatedAt": "2026-08-12T10:06:18Z"
+  },
+  {
+    "Name": "docker.io/nicolaka/netshoot",
+    "Tag": "latest",
+    "PackageId": 2307,
+    "CreatedAt": "2026-08-12T10:05:44Z"
+  },
+  {
+    "Name": "docker.io/oliver006/redis_exporter",
+    "Tag": "latest",
+    "PackageId": 2327,
+    "CreatedAt": "2026-08-12T10:07:13Z"
+  },
+  {
+    "Name": "docker.io/pgsty/minio",
+    "Tag": "release.2026-03-25t00-00-00z",
+    "PackageId": 2313,
+    "CreatedAt": "2026-08-12T10:06:11Z"
+  },
+  {
+    "Name": "docker.io/portainer/portainer-ce",
+    "Tag": "latest",
+    "PackageId": 2303,
+    "CreatedAt": "2026-08-12T10:05:24Z"
+  },
+  {
+    "Name": "docker.io/prom/alertmanager",
+    "Tag": "latest",
+    "PackageId": 2289,
+    "CreatedAt": "2026-08-12T10:04:19Z"
+  },
+  {
+    "Name": "docker.io/prom/blackbox-exporter",
+    "Tag": "latest",
+    "PackageId": 2323,
+    "CreatedAt": "2026-08-12T10:07:02Z"
+  },
+  {
+    "Name": "docker.io/prom/node-exporter",
+    "Tag": "latest",
+    "PackageId": 2287,
+    "CreatedAt": "2026-08-12T10:04:14Z"
+  },
+  {
+    "Name": "docker.io/prom/prometheus",
+    "Tag": "latest",
+    "PackageId": 2285,
+    "CreatedAt": "2026-08-12T10:04:10Z"
+  },
+  {
+    "Name": "docker.io/prometheuscommunity/postgres-exporter",
+    "Tag": "latest",
+    "PackageId": 2329,
+    "CreatedAt": "2026-08-12T10:07:17Z"
+  },
+  {
+    "Name": "docker.io/rockylinux/rockylinux",
+    "Tag": "10",
+    "PackageId": 2232,
+    "CreatedAt": "2026-08-12T09:56:54Z"
+  },
+  {
+    "Name": "docker.io/rockylinux/rockylinux",
+    "Tag": "9",
+    "PackageId": 2231,
+    "CreatedAt": "2026-08-12T09:56:44Z"
+  },
+  {
+    "Name": "docker.io/sonatype/nexus3",
+    "Tag": "3.94.1",
+    "PackageId": 2297,
+    "CreatedAt": "2026-08-12T10:05:09Z"
+  },
+  {
+    "Name": "docker.io/valkey/valkey",
+    "Tag": "8",
+    "PackageId": 2272,
+    "CreatedAt": "2026-08-12T10:02:59Z"
+  },
+  {
+    "Name": "ghcr.io/huggingface/text-embeddings-inference",
+    "Tag": "cpu-1.9",
+    "PackageId": 2351,
+    "CreatedAt": "2026-08-12T10:09:52Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/aspnet",
+    "Tag": "10.0",
+    "PackageId": 2333,
+    "CreatedAt": "2026-08-12T10:07:40Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/aspnet",
+    "Tag": "8.0",
+    "PackageId": 2343,
+    "CreatedAt": "2026-08-12T10:08:52Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/aspnet",
+    "Tag": "9.0",
+    "PackageId": 2339,
+    "CreatedAt": "2026-08-12T10:08:15Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime",
+    "Tag": "10.0",
+    "PackageId": 2335,
+    "CreatedAt": "2026-08-12T10:07:46Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime",
+    "Tag": "8.0",
+    "PackageId": 2348,
+    "CreatedAt": "2026-08-12T10:09:40Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime",
+    "Tag": "9.0",
+    "PackageId": 2340,
+    "CreatedAt": "2026-08-12T10:08:21Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime-deps",
+    "Tag": "10.0",
+    "PackageId": 2337,
+    "CreatedAt": "2026-08-12T10:07:51Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime-deps",
+    "Tag": "8.0",
+    "PackageId": 2349,
+    "CreatedAt": "2026-08-12T10:09:45Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime-deps",
+    "Tag": "9.0",
+    "PackageId": 2341,
+    "CreatedAt": "2026-08-12T10:08:27Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/sdk",
+    "Tag": "10.0",
+    "PackageId": 2331,
+    "CreatedAt": "2026-08-12T10:07:34Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/sdk",
+    "Tag": "8.0",
+    "PackageId": 2342,
+    "CreatedAt": "2026-08-12T10:08:45Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/sdk",
+    "Tag": "9.0",
+    "PackageId": 2338,
+    "CreatedAt": "2026-08-12T10:08:08Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/mssql/server",
+    "Tag": "2022-latest",
+    "PackageId": 2345,
+    "CreatedAt": "2026-08-12T10:09:25Z"
+  },
+  {
+    "Name": "mcr.microsoft.com/powershell",
+    "Tag": "latest",
+    "PackageId": 2347,
+    "CreatedAt": "2026-08-12T10:09:35Z"
+  },
+  {
+    "Name": "nginx",
+    "Tag": "1.28-alpine",
+    "PackageId": 2,
+    "CreatedAt": "2026-08-12T08:10:54Z"
+  }
+]

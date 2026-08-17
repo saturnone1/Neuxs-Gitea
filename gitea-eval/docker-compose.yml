@@ -1,0 +1,52 @@
+name: gitea-eval
+
+services:
+  gitea:
+    image: docker.gitea.com/gitea:1.27.0
+    container_name: gitea-eval
+    restart: unless-stopped
+    environment:
+      USER_UID: "1000"
+      USER_GID: "1000"
+      GITEA__database__DB_TYPE: sqlite3
+      GITEA__database__PATH: /data/gitea/gitea.db
+      GITEA__server__PROTOCOL: "${GITEA_PROTOCOL:-http}"
+      GITEA__server__DOMAIN: "${GITEA_DOMAIN:-localhost}"
+      GITEA__server__ROOT_URL: "${GITEA_ROOT_URL:-http://localhost:14500/}"
+      GITEA__server__SSH_DOMAIN: "${GITEA_SSH_DOMAIN:-localhost}"
+      GITEA__server__SSH_PORT: "${GITEA_SSH_PORT:-14522}"
+      GITEA__server__CERT_FILE: "${GITEA_CERT_FILE:-}"
+      GITEA__server__KEY_FILE: "${GITEA_KEY_FILE:-}"
+      GITEA__security__INSTALL_LOCK: "true"
+      GITEA__packages__ENABLED: "true"
+      GITEA__actions__ENABLED: "true"
+      GITEA__actions__DEFAULT_ACTIONS_URL: self
+      GITEA__cron.cleanup_packages__OLDER_THAN: "${GITEA_PACKAGE_CLEANUP_OLDER_THAN:-24h}"
+    ports:
+      - "${GITEA_WEB_PORT:-14500}:3000"
+      - "${GITEA_SSH_PORT:-14522}:22"
+    volumes:
+      - ./data:/data
+
+  runner:
+    image: docker.io/gitea/runner:1.0.0
+    container_name: gitea-runner
+    profiles: ["ci"]
+    restart: unless-stopped
+    depends_on:
+      - gitea
+    environment:
+      CONFIG_FILE: /config.yaml
+      GITEA_INSTANCE_URL: https://gitea:3000/
+      GITEA_RUNNER_REGISTRATION_TOKEN: "${GITEA_RUNNER_REGISTRATION_TOKEN:-}"
+      GITEA_RUNNER_NAME: airgap-runner
+      SSL_CERT_FILE: /certs/gitea-root-ca.crt
+    volumes:
+      - ./runner-data:/data
+      - ./ci/runner-config.yaml:/config.yaml:ro
+      - ./data/https/gitea-root-ca.crt:/certs/gitea-root-ca.crt:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+
+networks:
+  default:
+    name: gitea-airgap

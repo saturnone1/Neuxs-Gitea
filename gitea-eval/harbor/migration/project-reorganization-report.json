@@ -1,0 +1,852 @@
+[
+  {
+    "Name": "ci-rocky10",
+    "Tag": "2026.08",
+    "OldDestination": "harbor/services/ci-rocky10:2026.08",
+    "NewDestination": "harbor/mits3/ci-rocky10:2026.08",
+    "ExpectedDigest": "sha256:3c3297a7168f1411a4faade181e75d7166a8c85a152264e66e8a6980a236385d",
+    "NewDigest": "sha256:3c3297a7168f1411a4faade181e75d7166a8c85a152264e66e8a6980a236385d",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "ci-rocky9",
+    "Tag": "2026.08",
+    "OldDestination": "harbor/services/ci-rocky9:2026.08",
+    "NewDestination": "harbor/mits3/ci-rocky9:2026.08",
+    "ExpectedDigest": "sha256:b29ace3f5a53215ca96523349abe08fdb5c6d3f4b0159b0f2e0ae4740d8e9882",
+    "NewDigest": "sha256:b29ace3f5a53215ca96523349abe08fdb5c6d3f4b0159b0f2e0ae4740d8e9882",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/alpine/git",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/alpine/git:latest",
+    "NewDestination": "harbor/docker.io/alpine/git:latest",
+    "ExpectedDigest": "sha256:3a33f902ae271567c4ec629f0cde6cf7bad01bfca961870a64a39f89a7aefa19",
+    "NewDigest": "sha256:3a33f902ae271567c4ec629f0cde6cf7bad01bfca961870a64a39f89a7aefa19",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/curlimages/curl",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/curlimages/curl:latest",
+    "NewDestination": "harbor/docker.io/curlimages/curl:latest",
+    "ExpectedDigest": "sha256:1ab04d023ece37e6ec991bf3306ad04e0ef0084e94a5c6b6563cfcb9563169db",
+    "NewDigest": "sha256:1ab04d023ece37e6ec991bf3306ad04e0ef0084e94a5c6b6563cfcb9563169db",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/grafana/grafana",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/grafana/grafana:latest",
+    "NewDestination": "harbor/docker.io/grafana/grafana:latest",
+    "ExpectedDigest": "sha256:6392a5c821b0b0312ae3a707a6bb9468b083b3795a4ecdfbfac2e61fbd213339",
+    "NewDigest": "sha256:6392a5c821b0b0312ae3a707a6bb9468b083b3795a4ecdfbfac2e61fbd213339",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/grafana/loki",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/grafana/loki:latest",
+    "NewDestination": "harbor/docker.io/grafana/loki:latest",
+    "ExpectedDigest": "sha256:d80be589cf74b6d92747a1b155bec6f07bdd65e261f797fe93a78fb4e833032e",
+    "NewDigest": "sha256:d80be589cf74b6d92747a1b155bec6f07bdd65e261f797fe93a78fb4e833032e",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/grafana/promtail",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/grafana/promtail:latest",
+    "NewDestination": "harbor/docker.io/grafana/promtail:latest",
+    "ExpectedDigest": "sha256:238d8562dc29ec83d2f5933c7fd6e9469a90ea316a04f160dcc7cf842910ca94",
+    "NewDigest": "sha256:238d8562dc29ec83d2f5933c7fd6e9469a90ea316a04f160dcc7cf842910ca94",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/infiniflow/infinity",
+    "Tag": "v0.7.0",
+    "OldDestination": "harbor/services/docker.io/infiniflow/infinity:v0.7.0",
+    "NewDestination": "harbor/docker.io/infiniflow/infinity:v0.7.0",
+    "ExpectedDigest": "sha256:3a5c6132df96e90ce590b65b1a02d65ecbb483932eedcb4f32be695270fda1c8",
+    "NewDigest": "sha256:3a5c6132df96e90ce590b65b1a02d65ecbb483932eedcb4f32be695270fda1c8",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/alpine",
+    "Tag": "3.21",
+    "OldDestination": "harbor/services/docker.io/library/alpine:3.21",
+    "NewDestination": "harbor/docker.io/library/alpine:3.21",
+    "ExpectedDigest": "sha256:f27cad9117495d32d067133afff942cb2dc745dfe9163e949f6bfe8a6a245339",
+    "NewDigest": "sha256:f27cad9117495d32d067133afff942cb2dc745dfe9163e949f6bfe8a6a245339",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/alpine",
+    "Tag": "3.22",
+    "OldDestination": "harbor/services/docker.io/library/alpine:3.22",
+    "NewDestination": "harbor/docker.io/library/alpine:3.22",
+    "ExpectedDigest": "sha256:7c8cb692ae09657cbc4a3f3cbd0e8d5a2690ba38386aaaf252dbb060bf5eb2e6",
+    "NewDigest": "sha256:7c8cb692ae09657cbc4a3f3cbd0e8d5a2690ba38386aaaf252dbb060bf5eb2e6",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/alpine",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/library/alpine:latest",
+    "NewDestination": "harbor/docker.io/library/alpine:latest",
+    "ExpectedDigest": "sha256:79ff19e9084a00eece421b2523fb93e22d730e2c0e525905de047e848e56d95f",
+    "NewDigest": "sha256:79ff19e9084a00eece421b2523fb93e22d730e2c0e525905de047e848e56d95f",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/busybox",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/library/busybox:latest",
+    "NewDestination": "harbor/docker.io/library/busybox:latest",
+    "ExpectedDigest": "sha256:1cfa4e2b09e127b9c4ed43578d3f3c18e7d44ea47b9ea98475c0cbe9086525f8",
+    "NewDigest": "sha256:1cfa4e2b09e127b9c4ed43578d3f3c18e7d44ea47b9ea98475c0cbe9086525f8",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/debian",
+    "Tag": "12",
+    "OldDestination": "harbor/services/docker.io/library/debian:12",
+    "NewDestination": "harbor/docker.io/library/debian:12",
+    "ExpectedDigest": "sha256:41a613df4beca480a97c22b1f6837f7502cb95206e2cc2daf1ea3cb28f8755ab",
+    "NewDigest": "sha256:41a613df4beca480a97c22b1f6837f7502cb95206e2cc2daf1ea3cb28f8755ab",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/debian",
+    "Tag": "12-slim",
+    "OldDestination": "harbor/services/docker.io/library/debian:12-slim",
+    "NewDestination": "harbor/docker.io/library/debian:12-slim",
+    "ExpectedDigest": "sha256:63a496b5d3b99214b39f5ed70eb71a61e590a77979c79cbee4faf991f8c0783e",
+    "NewDigest": "sha256:63a496b5d3b99214b39f5ed70eb71a61e590a77979c79cbee4faf991f8c0783e",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/docker",
+    "Tag": "27-cli",
+    "OldDestination": "harbor/services/docker.io/library/docker:27-cli",
+    "NewDestination": "harbor/docker.io/library/docker:27-cli",
+    "ExpectedDigest": "sha256:f56779b4e86550493153cc8642c9c8e40b5d934e43cb5b4ea463aea5245c5c01",
+    "NewDigest": "sha256:f56779b4e86550493153cc8642c9c8e40b5d934e43cb5b4ea463aea5245c5c01",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/eclipse-temurin",
+    "Tag": "17-jre",
+    "OldDestination": "harbor/services/docker.io/library/eclipse-temurin:17-jre",
+    "NewDestination": "harbor/docker.io/library/eclipse-temurin:17-jre",
+    "ExpectedDigest": "sha256:c2e4377dff03f6d832095b8a4bcc7ed774c2e155c22f7d1f400b69897bed25d2",
+    "NewDigest": "sha256:c2e4377dff03f6d832095b8a4bcc7ed774c2e155c22f7d1f400b69897bed25d2",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/eclipse-temurin",
+    "Tag": "21-jdk",
+    "OldDestination": "harbor/services/docker.io/library/eclipse-temurin:21-jdk",
+    "NewDestination": "harbor/docker.io/library/eclipse-temurin:21-jdk",
+    "ExpectedDigest": "sha256:b3505e61d842e75a42b220ee71ed0fb03990155c0ac5634ab68b4391b2a56668",
+    "NewDigest": "sha256:b3505e61d842e75a42b220ee71ed0fb03990155c0ac5634ab68b4391b2a56668",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/eclipse-temurin",
+    "Tag": "21-jre",
+    "OldDestination": "harbor/services/docker.io/library/eclipse-temurin:21-jre",
+    "NewDestination": "harbor/docker.io/library/eclipse-temurin:21-jre",
+    "ExpectedDigest": "sha256:f62477c02fb164d7e6eed0c6a70a2d8cea7f6963938c19c300c6a15770a0bc62",
+    "NewDigest": "sha256:f62477c02fb164d7e6eed0c6a70a2d8cea7f6963938c19c300c6a15770a0bc62",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/golang",
+    "Tag": "1.24-bookworm",
+    "OldDestination": "harbor/services/docker.io/library/golang:1.24-bookworm",
+    "NewDestination": "harbor/docker.io/library/golang:1.24-bookworm",
+    "ExpectedDigest": "sha256:98d673f18a1aac43da744209873cb79323e11706f909251bcfb131828b95559d",
+    "NewDigest": "sha256:98d673f18a1aac43da744209873cb79323e11706f909251bcfb131828b95559d",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/gradle",
+    "Tag": "8-jdk21",
+    "OldDestination": "harbor/services/docker.io/library/gradle:8-jdk21",
+    "NewDestination": "harbor/docker.io/library/gradle:8-jdk21",
+    "ExpectedDigest": "sha256:d0aa7e96ca40f16f4e0a4d3ed88af8fdff39b3fd9ebea030ff51c8d866503169",
+    "NewDigest": "sha256:d0aa7e96ca40f16f4e0a4d3ed88af8fdff39b3fd9ebea030ff51c8d866503169",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/haproxy",
+    "Tag": "3.1-alpine",
+    "OldDestination": "harbor/services/docker.io/library/haproxy:3.1-alpine",
+    "NewDestination": "harbor/docker.io/library/haproxy:3.1-alpine",
+    "ExpectedDigest": "sha256:a229c5921b1a0ff7ec00b7ee1be2ea83b320e260e22dee8759ed85c6c4b388c3",
+    "NewDigest": "sha256:a229c5921b1a0ff7ec00b7ee1be2ea83b320e260e22dee8759ed85c6c4b388c3",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/httpd",
+    "Tag": "2.4-alpine",
+    "OldDestination": "harbor/services/docker.io/library/httpd:2.4-alpine",
+    "NewDestination": "harbor/docker.io/library/httpd:2.4-alpine",
+    "ExpectedDigest": "sha256:9f28bdbad8404ea885652012e846b71623a31176eba88394463242061ffcf8b7",
+    "NewDigest": "sha256:9f28bdbad8404ea885652012e846b71623a31176eba88394463242061ffcf8b7",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/mariadb",
+    "Tag": "11",
+    "OldDestination": "harbor/services/docker.io/library/mariadb:11",
+    "NewDestination": "harbor/docker.io/library/mariadb:11",
+    "ExpectedDigest": "sha256:d3515fc42e3600f785d434c1c5a385326a0f9a21431f2d9a81609789d25ce830",
+    "NewDigest": "sha256:d3515fc42e3600f785d434c1c5a385326a0f9a21431f2d9a81609789d25ce830",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/maven",
+    "Tag": "3.9-eclipse-temurin-21",
+    "OldDestination": "harbor/services/docker.io/library/maven:3.9-eclipse-temurin-21",
+    "NewDestination": "harbor/docker.io/library/maven:3.9-eclipse-temurin-21",
+    "ExpectedDigest": "sha256:9b95fbdd5ffab2facb986675f15a02c3d1836bc58d39e3bfd6fe534b080f9b30",
+    "NewDigest": "sha256:9b95fbdd5ffab2facb986675f15a02c3d1836bc58d39e3bfd6fe534b080f9b30",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/mongo",
+    "Tag": "8",
+    "OldDestination": "harbor/services/docker.io/library/mongo:8",
+    "NewDestination": "harbor/docker.io/library/mongo:8",
+    "ExpectedDigest": "sha256:41afd6e1183f57e4e4d03ab733070671fca8553da2b36f15d6e3fc9760494d17",
+    "NewDigest": "sha256:41afd6e1183f57e4e4d03ab733070671fca8553da2b36f15d6e3fc9760494d17",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/mysql",
+    "Tag": "8",
+    "OldDestination": "harbor/services/docker.io/library/mysql:8",
+    "NewDestination": "harbor/docker.io/library/mysql:8",
+    "ExpectedDigest": "sha256:1d6b6a8fcee8ff758ff151d017f5203cd06792a0e698f0a593c9dfcb14609cf0",
+    "NewDigest": "sha256:1d6b6a8fcee8ff758ff151d017f5203cd06792a0e698f0a593c9dfcb14609cf0",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/nats",
+    "Tag": "2.10-alpine",
+    "OldDestination": "harbor/services/docker.io/library/nats:2.10-alpine",
+    "NewDestination": "harbor/docker.io/library/nats:2.10-alpine",
+    "ExpectedDigest": "sha256:7e2f895a12d5bc4586191452f5dd20968e8c800d53622073a2730c38d6b0eccb",
+    "NewDigest": "sha256:7e2f895a12d5bc4586191452f5dd20968e8c800d53622073a2730c38d6b0eccb",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/nats",
+    "Tag": "2.11-alpine",
+    "OldDestination": "harbor/services/docker.io/library/nats:2.11-alpine",
+    "NewDestination": "harbor/docker.io/library/nats:2.11-alpine",
+    "ExpectedDigest": "sha256:a7d440bf0240e664ed74fc17c70d616e6ff4bb9890dc26f7276589daedd1e196",
+    "NewDigest": "sha256:a7d440bf0240e664ed74fc17c70d616e6ff4bb9890dc26f7276589daedd1e196",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/nginx",
+    "Tag": "1.28",
+    "OldDestination": "harbor/services/docker.io/library/nginx:1.28",
+    "NewDestination": "harbor/docker.io/library/nginx:1.28",
+    "ExpectedDigest": "sha256:0ee3ad542a77edbf8bd220a6ad7a080134eac7b2bb123c4d4b19e06e50a1fc94",
+    "NewDigest": "sha256:0ee3ad542a77edbf8bd220a6ad7a080134eac7b2bb123c4d4b19e06e50a1fc94",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/nginx",
+    "Tag": "1.28-alpine",
+    "OldDestination": "harbor/services/docker.io/library/nginx:1.28-alpine",
+    "NewDestination": "harbor/docker.io/library/nginx:1.28-alpine",
+    "ExpectedDigest": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+    "NewDigest": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/nginx",
+    "Tag": "alpine",
+    "OldDestination": "harbor/services/docker.io/library/nginx:alpine",
+    "NewDestination": "harbor/docker.io/library/nginx:alpine",
+    "ExpectedDigest": "sha256:1d40e3eb3bf4f138de1d67193f2aa5309fcaf343eb5ffadbf5e9439de1eb1ebb",
+    "NewDigest": "sha256:1d40e3eb3bf4f138de1d67193f2aa5309fcaf343eb5ffadbf5e9439de1eb1ebb",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/node",
+    "Tag": "20-alpine",
+    "OldDestination": "harbor/services/docker.io/library/node:20-alpine",
+    "NewDestination": "harbor/docker.io/library/node:20-alpine",
+    "ExpectedDigest": "sha256:afdf98210b07b586eb71fa22ba2e432e058e4cd1304d31ed60888755b8c865fb",
+    "NewDigest": "sha256:afdf98210b07b586eb71fa22ba2e432e058e4cd1304d31ed60888755b8c865fb",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/node",
+    "Tag": "22",
+    "OldDestination": "harbor/services/docker.io/library/node:22",
+    "NewDestination": "harbor/docker.io/library/node:22",
+    "ExpectedDigest": "sha256:b6ca9eabea5fc816699178b5dd4842270e1c42f90739afc93bbcfdf91a13512e",
+    "NewDigest": "sha256:b6ca9eabea5fc816699178b5dd4842270e1c42f90739afc93bbcfdf91a13512e",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/node",
+    "Tag": "22-alpine",
+    "OldDestination": "harbor/services/docker.io/library/node:22-alpine",
+    "NewDestination": "harbor/docker.io/library/node:22-alpine",
+    "ExpectedDigest": "sha256:76789712cd1ae89a1225eac9077010d68987a423588042dac30446f502f1858c",
+    "NewDigest": "sha256:76789712cd1ae89a1225eac9077010d68987a423588042dac30446f502f1858c",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/node",
+    "Tag": "22-bookworm-slim",
+    "OldDestination": "harbor/services/docker.io/library/node:22-bookworm-slim",
+    "NewDestination": "harbor/docker.io/library/node:22-bookworm-slim",
+    "ExpectedDigest": "sha256:0f65470961851f2354dc8e560853e2f428ea928436135fc7e35780ab100c7e00",
+    "NewDigest": "sha256:0f65470961851f2354dc8e560853e2f428ea928436135fc7e35780ab100c7e00",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/node",
+    "Tag": "22-slim",
+    "OldDestination": "harbor/services/docker.io/library/node:22-slim",
+    "NewDestination": "harbor/docker.io/library/node:22-slim",
+    "ExpectedDigest": "sha256:0f65470961851f2354dc8e560853e2f428ea928436135fc7e35780ab100c7e00",
+    "NewDigest": "sha256:0f65470961851f2354dc8e560853e2f428ea928436135fc7e35780ab100c7e00",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/postgres",
+    "Tag": "16-alpine",
+    "OldDestination": "harbor/services/docker.io/library/postgres:16-alpine",
+    "NewDestination": "harbor/docker.io/library/postgres:16-alpine",
+    "ExpectedDigest": "sha256:7a396fd264a2067788b6551122b50f162bf6136312c7fc9d74381cb92c648382",
+    "NewDigest": "sha256:7a396fd264a2067788b6551122b50f162bf6136312c7fc9d74381cb92c648382",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/postgres",
+    "Tag": "17",
+    "OldDestination": "harbor/services/docker.io/library/postgres:17",
+    "NewDestination": "harbor/docker.io/library/postgres:17",
+    "ExpectedDigest": "sha256:cb875afe6d2e8593c28c22d37d0fd7aaf035c43a42e2f7792cd4c09ceb6beac5",
+    "NewDigest": "sha256:cb875afe6d2e8593c28c22d37d0fd7aaf035c43a42e2f7792cd4c09ceb6beac5",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/postgres",
+    "Tag": "17-alpine",
+    "OldDestination": "harbor/services/docker.io/library/postgres:17-alpine",
+    "NewDestination": "harbor/docker.io/library/postgres:17-alpine",
+    "ExpectedDigest": "sha256:af194ccf3e2d7fe367012c7b88ce8b816c5c889b18a5b316799a1f0d7eac746a",
+    "NewDigest": "sha256:af194ccf3e2d7fe367012c7b88ce8b816c5c889b18a5b316799a1f0d7eac746a",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.11-slim",
+    "OldDestination": "harbor/services/docker.io/library/python:3.11-slim",
+    "NewDestination": "harbor/docker.io/library/python:3.11-slim",
+    "ExpectedDigest": "sha256:00af38ae2ed311628970782e8a2d7f014d8909dbc63cb97bc0a158187f4db045",
+    "NewDigest": "sha256:00af38ae2ed311628970782e8a2d7f014d8909dbc63cb97bc0a158187f4db045",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.12",
+    "OldDestination": "harbor/services/docker.io/library/python:3.12",
+    "NewDestination": "harbor/docker.io/library/python:3.12",
+    "ExpectedDigest": "sha256:2b43765aeba5f9225e25bb4e03181d2ab02259c2a8240fd742bdcbc3fffa50f7",
+    "NewDigest": "sha256:2b43765aeba5f9225e25bb4e03181d2ab02259c2a8240fd742bdcbc3fffa50f7",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.12-bookworm",
+    "OldDestination": "harbor/services/docker.io/library/python:3.12-bookworm",
+    "NewDestination": "harbor/docker.io/library/python:3.12-bookworm",
+    "ExpectedDigest": "sha256:058149828b8d4a90425f5ae6d255ee1fcfe73bf7d749635d824f4e033460d83c",
+    "NewDigest": "sha256:058149828b8d4a90425f5ae6d255ee1fcfe73bf7d749635d824f4e033460d83c",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.12-slim",
+    "OldDestination": "harbor/services/docker.io/library/python:3.12-slim",
+    "NewDestination": "harbor/docker.io/library/python:3.12-slim",
+    "ExpectedDigest": "sha256:cab2dbf575e971934a81e4622f5aba17aa7929719bd7e31033a3a83b97fd0464",
+    "NewDigest": "sha256:cab2dbf575e971934a81e4622f5aba17aa7929719bd7e31033a3a83b97fd0464",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.12-slim-bookworm",
+    "OldDestination": "harbor/services/docker.io/library/python:3.12-slim-bookworm",
+    "NewDestination": "harbor/docker.io/library/python:3.12-slim-bookworm",
+    "ExpectedDigest": "sha256:72d3d75f2639ab82b34b29390ad3d6e0827c775befee94edda8e9976818f488d",
+    "NewDigest": "sha256:72d3d75f2639ab82b34b29390ad3d6e0827c775befee94edda8e9976818f488d",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/python",
+    "Tag": "3.13-slim",
+    "OldDestination": "harbor/services/docker.io/library/python:3.13-slim",
+    "NewDestination": "harbor/docker.io/library/python:3.13-slim",
+    "ExpectedDigest": "sha256:afe189875f1d2f9b45e287834fb9f2c273a5d59d354ae4050ab9affbf0a6ba06",
+    "NewDigest": "sha256:afe189875f1d2f9b45e287834fb9f2c273a5d59d354ae4050ab9affbf0a6ba06",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/rabbitmq",
+    "Tag": "4-management",
+    "OldDestination": "harbor/services/docker.io/library/rabbitmq:4-management",
+    "NewDestination": "harbor/docker.io/library/rabbitmq:4-management",
+    "ExpectedDigest": "sha256:36703420d34df0701f441730ef0ee5a28efc27611ca5b4b48a2bf6571c9b2854",
+    "NewDigest": "sha256:36703420d34df0701f441730ef0ee5a28efc27611ca5b4b48a2bf6571c9b2854",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/redis",
+    "Tag": "7-alpine",
+    "OldDestination": "harbor/services/docker.io/library/redis:7-alpine",
+    "NewDestination": "harbor/docker.io/library/redis:7-alpine",
+    "ExpectedDigest": "sha256:9702d01c1f10c3ea9f48211b4362e44f154ff02d063e6f7268eba804059f53bf",
+    "NewDigest": "sha256:9702d01c1f10c3ea9f48211b4362e44f154ff02d063e6f7268eba804059f53bf",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/redis",
+    "Tag": "8",
+    "OldDestination": "harbor/services/docker.io/library/redis:8",
+    "NewDestination": "harbor/docker.io/library/redis:8",
+    "ExpectedDigest": "sha256:3cdb04fc82d909d929d4fcf30ee8011491a8dcc0a91a44b8757fa13077d0e06f",
+    "NewDigest": "sha256:3cdb04fc82d909d929d4fcf30ee8011491a8dcc0a91a44b8757fa13077d0e06f",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/registry",
+    "Tag": "2",
+    "OldDestination": "harbor/services/docker.io/library/registry:2",
+    "NewDestination": "harbor/docker.io/library/registry:2",
+    "ExpectedDigest": "sha256:46faa9a1ae6813194b53921a370f2f4f8c5e1aae228a89bceafef5847a6a3278",
+    "NewDigest": "sha256:46faa9a1ae6813194b53921a370f2f4f8c5e1aae228a89bceafef5847a6a3278",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/rust",
+    "Tag": "1-slim-bookworm",
+    "OldDestination": "harbor/services/docker.io/library/rust:1-slim-bookworm",
+    "NewDestination": "harbor/docker.io/library/rust:1-slim-bookworm",
+    "ExpectedDigest": "sha256:b001fed8c602fe3126bfee18c7afa14fe58dc855ce1d0cdfb4ac3ee7d6361a1c",
+    "NewDigest": "sha256:b001fed8c602fe3126bfee18c7afa14fe58dc855ce1d0cdfb4ac3ee7d6361a1c",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/telegraf",
+    "Tag": "1.35-alpine",
+    "OldDestination": "harbor/services/docker.io/library/telegraf:1.35-alpine",
+    "NewDestination": "harbor/docker.io/library/telegraf:1.35-alpine",
+    "ExpectedDigest": "sha256:9d4345e1cbea1692800b2bca89494a285dcdaa455d92ab5477366cf36c9c2e90",
+    "NewDigest": "sha256:9d4345e1cbea1692800b2bca89494a285dcdaa455d92ab5477366cf36c9c2e90",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/traefik",
+    "Tag": "v3.3",
+    "OldDestination": "harbor/services/docker.io/library/traefik:v3.3",
+    "NewDestination": "harbor/docker.io/library/traefik:v3.3",
+    "ExpectedDigest": "sha256:8884ac1939c29f829857dd35229aec4d070a9bd8551c56aee9b81e9df137512e",
+    "NewDigest": "sha256:8884ac1939c29f829857dd35229aec4d070a9bd8551c56aee9b81e9df137512e",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/ubuntu",
+    "Tag": "22.04",
+    "OldDestination": "harbor/services/docker.io/library/ubuntu:22.04",
+    "NewDestination": "harbor/docker.io/library/ubuntu:22.04",
+    "ExpectedDigest": "sha256:0199853f6d6b20b0424f3c5694a72a62764f01e6a771b1eb48a4197848986c7e",
+    "NewDigest": "sha256:0199853f6d6b20b0424f3c5694a72a62764f01e6a771b1eb48a4197848986c7e",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/library/ubuntu",
+    "Tag": "24.04",
+    "OldDestination": "harbor/services/docker.io/library/ubuntu:24.04",
+    "NewDestination": "harbor/docker.io/library/ubuntu:24.04",
+    "ExpectedDigest": "sha256:019e8eb29a85e74d64925745884f2ec79aa27e3feab36353d24656f4d6b89467",
+    "NewDigest": "sha256:019e8eb29a85e74d64925745884f2ec79aa27e3feab36353d24656f4d6b89467",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/minio/mc",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/minio/mc:latest",
+    "NewDestination": "harbor/docker.io/minio/mc:latest",
+    "ExpectedDigest": "sha256:eb4ea9884b77704230e2423e9004d2fa738dc272876b9cc41a297d29443b8780",
+    "NewDigest": "sha256:eb4ea9884b77704230e2423e9004d2fa738dc272876b9cc41a297d29443b8780",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/minio/minio",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/minio/minio:latest",
+    "NewDestination": "harbor/docker.io/minio/minio:latest",
+    "ExpectedDigest": "sha256:a1a8bd4ac40ad7881a245bab97323e18f971e4d4cba2c2007ec1bedd21cbaba2",
+    "NewDigest": "sha256:a1a8bd4ac40ad7881a245bab97323e18f971e4d4cba2c2007ec1bedd21cbaba2",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/nicolaka/netshoot",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/nicolaka/netshoot:latest",
+    "NewDestination": "harbor/docker.io/nicolaka/netshoot:latest",
+    "ExpectedDigest": "sha256:147f2c4cb0aa7a741151bce2bfef71d9e1a04631636e24665ee2a5ed799feb47",
+    "NewDigest": "sha256:147f2c4cb0aa7a741151bce2bfef71d9e1a04631636e24665ee2a5ed799feb47",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/oliver006/redis_exporter",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/oliver006/redis_exporter:latest",
+    "NewDestination": "harbor/docker.io/oliver006/redis_exporter:latest",
+    "ExpectedDigest": "sha256:ead15fa913b45314068b9237bb5eff1e97bcb41d63fbe6267befe34667b5f856",
+    "NewDigest": "sha256:ead15fa913b45314068b9237bb5eff1e97bcb41d63fbe6267befe34667b5f856",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/pgsty/minio",
+    "Tag": "release.2026-03-25t00-00-00z",
+    "OldDestination": "harbor/services/docker.io/pgsty/minio:release.2026-03-25t00-00-00z",
+    "NewDestination": "harbor/docker.io/pgsty/minio:release.2026-03-25t00-00-00z",
+    "ExpectedDigest": "sha256:36382abe97cb0947728faf2c03049d4e483b9f5ba10f57c233b96962c4e29eb2",
+    "NewDigest": "sha256:36382abe97cb0947728faf2c03049d4e483b9f5ba10f57c233b96962c4e29eb2",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/portainer/portainer-ce",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/portainer/portainer-ce:latest",
+    "NewDestination": "harbor/docker.io/portainer/portainer-ce:latest",
+    "ExpectedDigest": "sha256:f07b796d0ecf06b7a2ffabcd0b2d0366b8ab18242929592f2b30275279ae591e",
+    "NewDigest": "sha256:f07b796d0ecf06b7a2ffabcd0b2d0366b8ab18242929592f2b30275279ae591e",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/prom/alertmanager",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/prom/alertmanager:latest",
+    "NewDestination": "harbor/docker.io/prom/alertmanager:latest",
+    "ExpectedDigest": "sha256:a89f8d4520954079275441eecdb71444328bd90633dd4eddfc33b9ed657f349b",
+    "NewDigest": "sha256:a89f8d4520954079275441eecdb71444328bd90633dd4eddfc33b9ed657f349b",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/prom/blackbox-exporter",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/prom/blackbox-exporter:latest",
+    "NewDestination": "harbor/docker.io/prom/blackbox-exporter:latest",
+    "ExpectedDigest": "sha256:43027b43fb785b7c5adc53bd3b5dbc1a258270a2e8aff24f477b45c4e38dac68",
+    "NewDigest": "sha256:43027b43fb785b7c5adc53bd3b5dbc1a258270a2e8aff24f477b45c4e38dac68",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/prom/node-exporter",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/prom/node-exporter:latest",
+    "NewDestination": "harbor/docker.io/prom/node-exporter:latest",
+    "ExpectedDigest": "sha256:da83fae85603c4e47e6c68369a7d746e2dda683dc35ea2e234b4f171e0d92798",
+    "NewDigest": "sha256:da83fae85603c4e47e6c68369a7d746e2dda683dc35ea2e234b4f171e0d92798",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/prom/prometheus",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/prom/prometheus:latest",
+    "NewDestination": "harbor/docker.io/prom/prometheus:latest",
+    "ExpectedDigest": "sha256:1147c92841726a6fef55fe6124491d6f85480f8de204f7d420304ca5bbd0a8f7",
+    "NewDigest": "sha256:1147c92841726a6fef55fe6124491d6f85480f8de204f7d420304ca5bbd0a8f7",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/prometheuscommunity/postgres-exporter",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/docker.io/prometheuscommunity/postgres-exporter:latest",
+    "NewDestination": "harbor/docker.io/prometheuscommunity/postgres-exporter:latest",
+    "ExpectedDigest": "sha256:4f3d82803c1f99ea5e767890de3557d2479ebbc711f63f2e04c663daa840057a",
+    "NewDigest": "sha256:4f3d82803c1f99ea5e767890de3557d2479ebbc711f63f2e04c663daa840057a",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/rockylinux/rockylinux",
+    "Tag": "10",
+    "OldDestination": "harbor/services/docker.io/rockylinux/rockylinux:10",
+    "NewDestination": "harbor/docker.io/rockylinux/rockylinux:10",
+    "ExpectedDigest": "sha256:e372170ca8630f0f03e9b70fdd0bf4a3ce3426b0de7cdba615f06337389de176",
+    "NewDigest": "sha256:e372170ca8630f0f03e9b70fdd0bf4a3ce3426b0de7cdba615f06337389de176",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/rockylinux/rockylinux",
+    "Tag": "9",
+    "OldDestination": "harbor/services/docker.io/rockylinux/rockylinux:9",
+    "NewDestination": "harbor/docker.io/rockylinux/rockylinux:9",
+    "ExpectedDigest": "sha256:ed654c694190a670bb5c33f68995b862214fc96ffbdca95e07a8935ba0a3717d",
+    "NewDigest": "sha256:ed654c694190a670bb5c33f68995b862214fc96ffbdca95e07a8935ba0a3717d",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/sonatype/nexus3",
+    "Tag": "3.94.1",
+    "OldDestination": "harbor/services/docker.io/sonatype/nexus3:3.94.1",
+    "NewDestination": "harbor/docker.io/sonatype/nexus3:3.94.1",
+    "ExpectedDigest": "sha256:18f9642c3a46dece37d6b36c8afe467f33759a73264ae9d7a5b46f3eba9532d6",
+    "NewDigest": "sha256:18f9642c3a46dece37d6b36c8afe467f33759a73264ae9d7a5b46f3eba9532d6",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "docker.io/valkey/valkey",
+    "Tag": "8",
+    "OldDestination": "harbor/services/docker.io/valkey/valkey:8",
+    "NewDestination": "harbor/docker.io/valkey/valkey:8",
+    "ExpectedDigest": "sha256:c243b36ee422e70172dfe95bc0b602b0b6939c9caee3c4bf418044cc60ea2d3c",
+    "NewDigest": "sha256:c243b36ee422e70172dfe95bc0b602b0b6939c9caee3c4bf418044cc60ea2d3c",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "ghcr.io/huggingface/text-embeddings-inference",
+    "Tag": "cpu-1.9",
+    "OldDestination": "harbor/services/ghcr.io/huggingface/text-embeddings-inference:cpu-1.9",
+    "NewDestination": "harbor/ghcr.io/huggingface/text-embeddings-inference:cpu-1.9",
+    "ExpectedDigest": "sha256:c26a226262ad4ff3330fb30b76653c1bb65da2fcf413b92284545a010e0a8a48",
+    "NewDigest": "sha256:c26a226262ad4ff3330fb30b76653c1bb65da2fcf413b92284545a010e0a8a48",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/aspnet",
+    "Tag": "10.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/aspnet:10.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/aspnet:10.0",
+    "ExpectedDigest": "sha256:bab27d29d13f9e903442c5fe83d7e162013747c6a101850f21049d17248afb85",
+    "NewDigest": "sha256:bab27d29d13f9e903442c5fe83d7e162013747c6a101850f21049d17248afb85",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/aspnet",
+    "Tag": "8.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/aspnet:8.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/aspnet:8.0",
+    "ExpectedDigest": "sha256:f2394291cac4674188c517e4687db78cf8fdc753c6b3e45606cfb35135480d36",
+    "NewDigest": "sha256:f2394291cac4674188c517e4687db78cf8fdc753c6b3e45606cfb35135480d36",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/aspnet",
+    "Tag": "9.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/aspnet:9.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/aspnet:9.0",
+    "ExpectedDigest": "sha256:4972103725bd69e18c3968b437f6e76f0d37b3d45f1948a15bb8a11d48bb95e8",
+    "NewDigest": "sha256:4972103725bd69e18c3968b437f6e76f0d37b3d45f1948a15bb8a11d48bb95e8",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime",
+    "Tag": "10.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/runtime:10.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/runtime:10.0",
+    "ExpectedDigest": "sha256:4d3f0fed221262600ace6384e809d7954a2d77266bc2f08193f763c5702bedce",
+    "NewDigest": "sha256:4d3f0fed221262600ace6384e809d7954a2d77266bc2f08193f763c5702bedce",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime",
+    "Tag": "8.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/runtime:8.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/runtime:8.0",
+    "ExpectedDigest": "sha256:44a59ee9111e2b6666ff7fe142a6ff043e07661227efc25cf27312f49c722874",
+    "NewDigest": "sha256:44a59ee9111e2b6666ff7fe142a6ff043e07661227efc25cf27312f49c722874",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime",
+    "Tag": "9.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/runtime:9.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/runtime:9.0",
+    "ExpectedDigest": "sha256:483b733e689ab5f6c7c369e84f901c915af6fd26cbcbb66987df85af162d9070",
+    "NewDigest": "sha256:483b733e689ab5f6c7c369e84f901c915af6fd26cbcbb66987df85af162d9070",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime-deps",
+    "Tag": "10.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/runtime-deps:10.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/runtime-deps:10.0",
+    "ExpectedDigest": "sha256:e6508f4bfffe893467e70c54b68a2d28b93fc5d1a69f3de0a3ce69d131ca274e",
+    "NewDigest": "sha256:e6508f4bfffe893467e70c54b68a2d28b93fc5d1a69f3de0a3ce69d131ca274e",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime-deps",
+    "Tag": "8.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/runtime-deps:8.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/runtime-deps:8.0",
+    "ExpectedDigest": "sha256:0a7ec4fcf4922751eb630825c22a2bdbbf2ae64a23a38fb90c53377cf3a68bfc",
+    "NewDigest": "sha256:0a7ec4fcf4922751eb630825c22a2bdbbf2ae64a23a38fb90c53377cf3a68bfc",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/runtime-deps",
+    "Tag": "9.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/runtime-deps:9.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/runtime-deps:9.0",
+    "ExpectedDigest": "sha256:1615015d3efc44fbeccd9ca04d92b0c32be18be06fc305e58ef24af7f023f6e6",
+    "NewDigest": "sha256:1615015d3efc44fbeccd9ca04d92b0c32be18be06fc305e58ef24af7f023f6e6",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/sdk",
+    "Tag": "10.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/sdk:10.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/sdk:10.0",
+    "ExpectedDigest": "sha256:7a91ccecc26d71bf7688c627a6b5eae2e27bb2cd1e37e8abe738348904245692",
+    "NewDigest": "sha256:7a91ccecc26d71bf7688c627a6b5eae2e27bb2cd1e37e8abe738348904245692",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/sdk",
+    "Tag": "8.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/sdk:8.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/sdk:8.0",
+    "ExpectedDigest": "sha256:2dd7f3b0ad1dfda8507d3dd023b67213acb35489632a0c48efb6cee1dbe0eca9",
+    "NewDigest": "sha256:2dd7f3b0ad1dfda8507d3dd023b67213acb35489632a0c48efb6cee1dbe0eca9",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/dotnet/sdk",
+    "Tag": "9.0",
+    "OldDestination": "harbor/services/mcr.microsoft.com/dotnet/sdk:9.0",
+    "NewDestination": "harbor/mcr.microsoft.com/dotnet/sdk:9.0",
+    "ExpectedDigest": "sha256:06a75f53a5d000ac7e041165295a1dffc1c7c0138350dbb0787229dc64469d8d",
+    "NewDigest": "sha256:06a75f53a5d000ac7e041165295a1dffc1c7c0138350dbb0787229dc64469d8d",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/mssql/server",
+    "Tag": "2022-latest",
+    "OldDestination": "harbor/services/mcr.microsoft.com/mssql/server:2022-latest",
+    "NewDestination": "harbor/mcr.microsoft.com/mssql/server:2022-latest",
+    "ExpectedDigest": "sha256:ba4c8329f48fb8f02e1416be6a930ebfd71268caee78aa985f3af4315e457c89",
+    "NewDigest": "sha256:ba4c8329f48fb8f02e1416be6a930ebfd71268caee78aa985f3af4315e457c89",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "mcr.microsoft.com/powershell",
+    "Tag": "latest",
+    "OldDestination": "harbor/services/mcr.microsoft.com/powershell:latest",
+    "NewDestination": "harbor/mcr.microsoft.com/powershell:latest",
+    "ExpectedDigest": "sha256:73c08403182e3cd1a62176b6723645b2d2037cda8deefc0e2c2c01cb814abe43",
+    "NewDigest": "sha256:73c08403182e3cd1a62176b6723645b2d2037cda8deefc0e2c2c01cb814abe43",
+    "Status": "copied-and-validated",
+    "Error": null
+  },
+  {
+    "Name": "nginx",
+    "Tag": "1.28-alpine",
+    "OldDestination": "harbor/services/nginx:1.28-alpine",
+    "NewDestination": "harbor/docker.io/library/nginx:1.28-alpine",
+    "ExpectedDigest": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+    "NewDigest": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+    "Status": "copied-and-validated",
+    "Error": null
+  }
+]

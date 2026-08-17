@@ -1,0 +1,7 @@
+FROM gitea-airgap/rocky9-base:2026.08
+
+USER root
+COPY data/https/gitea-root-ca.crt /etc/pki/ca-trust/source/anchors/gitea-airgap-root-ca.crt
+RUN update-ca-trust
+
+LABEL org.opencontainers.image.title="Gitea airgap Rocky Linux 9 CI job image"

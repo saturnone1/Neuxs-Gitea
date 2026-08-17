@@ -1,0 +1,67 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+config_file="/etc/mits3-airgap.conf"
+if [[ ! -r "$config_file" ]]; then
+  echo "MITS3 Harbor config not found: $config_file" >&2
+  exit 1
+fi
+# shellcheck source=/dev/null
+source "$config_file"
+: "${MITS3_HARBOR_REGISTRY:?Missing MITS3_HARBOR_REGISTRY}"
+
+if [[ $# -lt 2 || $# -gt 3 ]]; then
+  echo "Usage: docker-mits3 pull <original-image>" >&2
+  echo "   or: docker-mits3 push <local-image> [project/repository]" >&2
+  exit 2
+fi
+action="$1"
+shift
+if [[ "$action" != "pull" && "$action" != "push" ]]; then
+  echo "First argument must be pull or push." >&2
+  exit 2
+fi
+
+image="$1"
+prefix="${MITS3_HARBOR_REGISTRY}/"
+if [[ "$action" == "pull" ]]; then
+  if [[ $# -ne 1 ]]; then
+    echo "docker-mits3 pull accepts one image reference." >&2
+    exit 2
+  fi
+  if [[ "$image" == "$prefix"* ]]; then
+    remote_image="$image"
+  elif [[ "$image" != */* ]]; then
+    remote_image="${prefix}docker.io/library/${image}"
+  else
+    first_part="${image%%/*}"
+    if [[ "$first_part" == *.* || "$first_part" == *:* || "$first_part" == localhost ]]; then
+      remote_image="${prefix}${image}"
+    else
+      remote_image="${prefix}docker.io/${image}"
+    fi
+  fi
+  echo "MITS3 Harbor pull: $remote_image"
+  docker pull "$remote_image"
+  if [[ "$image" != *@* ]]; then
+    docker tag "$remote_image" "$image"
+    echo "Local original tag created: $image"
+  fi
+  exit 0
+fi
+
+repository="${2:-$image}"
+repository="${repository#/}"
+if [[ "$repository" == "$prefix"* ]]; then
+  remote_image="$repository"
+else
+  if [[ "$repository" != */* ]]; then
+    echo "Harbor project is required, for example: mits3/my-service:1.0" >&2
+    exit 2
+  fi
+  remote_image="${prefix}${repository}"
+fi
+echo "MITS3 Harbor tag: $image -> $remote_image"
+docker tag "$image" "$remote_image"
+docker push "$remote_image"
+echo "MITS3 Harbor push complete: $remote_image"
