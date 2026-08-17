@@ -1,0 +1,44 @@
+name: Real Runner Smoke Test
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  rocky9:
+    runs-on: rocky-9
+    steps:
+      - name: Checkout from internal Gitea
+        uses: http://host.docker.internal:14500/actions/checkout@v4
+        with:
+          github-server-url: http://host.docker.internal:14500
+
+      - name: Verify Rocky 9 toolchain
+        run: |
+          test -f README.md
+          grep -q 'release 9.8' /etc/rocky-release
+          dotnet --list-sdks | grep -q '^10.0.400 '
+          node --version | grep -q '^v24.'
+          python3 --version
+          git --version
+          gcc --version | head -1
+          cmake --version | head -1
+
+  rocky10:
+    runs-on: rocky-10
+    steps:
+      - name: Checkout from internal Gitea
+        uses: http://host.docker.internal:14500/actions/checkout@v4
+        with:
+          github-server-url: http://host.docker.internal:14500
+
+      - name: Verify Rocky 10 toolchain
+        run: |
+          test -f README.md
+          grep -q 'release 10.2' /etc/rocky-release
+          dotnet --list-sdks | grep -q '^10.0.400 '
+          node --version | grep -Eq '^v(22|24).'
+          python3 --version
+          git --version
+          gcc --version | head -1
+          cmake --version | head -1
