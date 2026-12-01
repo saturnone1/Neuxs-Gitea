@@ -9,6 +9,10 @@ $files = foreach ($d in $Dirs) {
     if (Test-Path $d) { Get-ChildItem $d -Recurse -File | Where-Object { $_.Extension -in '.whl', '.nupkg', '.tgz', '.gz', '.zip' } }
 }
 "검사 대상: $($files.Count) 개"
+if (!$files.Count) {
+    Write-Error '검사할 패키지 아카이브가 없습니다.'
+    exit 1
+}
 
 $bad = [System.Collections.Concurrent.ConcurrentBag[string]]::new()
 $files | ForEach-Object -ThrottleLimit 8 -Parallel {
