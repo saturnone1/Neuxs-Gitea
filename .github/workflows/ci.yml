@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Parse tracked PowerShell scripts
+        shell: pwsh
+        run: |
+          $scripts = @(git ls-files -- '*.ps1')
+          if (-not $scripts.Count) { throw 'No tracked PowerShell scripts were found' }
+          $failures = foreach ($script in $scripts) {
+            $tokens = $null
+            $errors = $null
+            [void][System.Management.Automation.Language.Parser]::ParseFile(
+              (Join-Path $PWD $script), [ref]$tokens, [ref]$errors)
+            foreach ($errorItem in $errors) { "$($script): $($errorItem.Message)" }
+          }
+          if ($failures) { throw ($failures -join [Environment]::NewLine) }
+
+  ci-gate:
+    name: CI Gate
+    if: ${{ always() }}
+    needs: [verify]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Require all CI jobs to pass
+        if: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || contains(needs.*.result, 'skipped') }}
+        run: exit 1
