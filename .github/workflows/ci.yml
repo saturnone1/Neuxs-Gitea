@@ -30,6 +30,10 @@ jobs:
           }
           if ($failures) { throw ($failures -join [Environment]::NewLine) }
 
+      - name: Exercise offline package validation with synthetic inputs
+        shell: pwsh
+        run: ./tests/test-validate-artifacts.ps1
+
   ci-gate:
     name: CI Gate
     if: ${{ always() }}
