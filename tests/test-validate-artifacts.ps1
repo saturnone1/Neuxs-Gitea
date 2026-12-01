@@ -43,3 +43,5 @@ try {
         Remove-Item -LiteralPath $fixtureRoot
     }
 }
+
+exit 0
