@@ -1,6 +1,6 @@
-Harbor UI and Registry: 192.0.2.11:14543
+Harbor UI and Registry: 192.0.2.10:14543
 Projects: docker.io, mcr.microsoft.com, ghcr.io, mits3
-Login: docker login 192.0.2.11:14543
+Login: docker login 192.0.2.10:14543
 Pull helper: docker-mits3 pull mcr.microsoft.com/dotnet/sdk:10.0
 Push helper: docker-mits3 push my-service:1.0 mits3/my-service:1.0
-Raw pull path: docker pull 192.0.2.11:14543/docker.io/library/alpine:3.22
+Raw pull path: docker pull 192.0.2.10:14543/docker.io/library/alpine:3.22

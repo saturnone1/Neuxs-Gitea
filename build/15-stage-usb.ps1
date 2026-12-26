@@ -89,7 +89,7 @@ Copy-Item curlrc.example curlrc
 Nexus 에 네트워크로 닿는 윈도우 PC 어디서든 됩니다 (서버에 직접 안 올라가도 됩니다).
 
 ```powershell
-$nx = 'http://192.0.2.10:18081'    # 폐쇄망 Nexus 주소로 교체
+$nx = 'http://192.0.2.20:18081'    # 폐쇄망 Nexus 주소로 교체
 
 # npm — 반드시 -Parallel 1 (동시에 올리면 패키지 목록이 덮어써집니다)
 .\upload.ps1 -NexusUrl $nx -Dir ..\npm-react -Repository npm-hosted   -Format npm   -Filter *.tgz -Parallel 1

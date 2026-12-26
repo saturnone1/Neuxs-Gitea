@@ -2,7 +2,7 @@
   복원 직후 자가 점검 (Windows)
 
       .\scripts\healthcheck.ps1
-      .\scripts\healthcheck.ps1 -NexusHost 192.0.2.10   # 다른 PC 에서 원격 점검
+      .\scripts\healthcheck.ps1 -NexusHost 192.0.2.20   # 다른 PC 에서 원격 점검
 
   "반입했는데 막상 안 되더라" 를 막기 위한 스크립트다.
   설정만 보는 게 아니라 실제로 pull / install 을 해 본다.

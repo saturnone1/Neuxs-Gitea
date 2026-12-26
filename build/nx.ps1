@@ -1,7 +1,7 @@
 # Nexus REST helper. Credentials read from nxcred.txt (user:pass on line 1).
 $ErrorActionPreference = 'Stop'
 # 기본은 로컬 Nexus. 다른 서버를 보려면 NEXUS_URL 환경변수를 지정한다.
-#   $env:NEXUS_URL = 'http://192.0.2.10:18081'
+#   $env:NEXUS_URL = 'http://192.0.2.20:18081'
 $script:NxBase = if ($env:NEXUS_URL) { $env:NEXUS_URL.TrimEnd('/') } else { 'http://localhost:18081' }
 $credFile = Join-Path $PSScriptRoot 'nxcred.txt'
 $pair = (Get-Content $credFile -Raw).Trim()
