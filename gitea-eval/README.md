@@ -26,7 +26,7 @@
 최종 IP로 설치하려면 다음처럼 실행합니다.
 
 ```powershell
-.\setup-airgap-platform.ps1 -ServerIP 10.29.43.66 -OpenFirewall
+.\setup-airgap-platform.ps1 -ServerIP 192.0.2.10 -OpenFirewall
 ```
 
 > `data\https\gitea-root-ca.key`는 CA 개인 키입니다. 서버 번들 안에만 보관하고 클라이언트나 외부에 배포하지 마세요.

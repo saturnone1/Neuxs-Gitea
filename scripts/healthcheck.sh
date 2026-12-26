@@ -2,7 +2,7 @@
 # 복원 직후 자가 점검 (Linux)
 #
 #   ./scripts/healthcheck.sh                 # 로컬
-#   ./scripts/healthcheck.sh 10.10.10.50     # 원격
+#   ./scripts/healthcheck.sh 192.0.2.20     # 원격
 #
 # 설정만 확인하는 게 아니라 실제 pull / install 을 해 본다.
 set -uo pipefail

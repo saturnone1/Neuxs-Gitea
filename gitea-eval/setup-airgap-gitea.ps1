@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Position = 0)]
-    [string]$ServerIP = '10.29.43.66',
+    [string]$ServerIP = '192.0.2.10',
 
     [ValidateRange(1, 65535)]
     [int]$HttpsPort = 14500,
@@ -133,7 +133,7 @@ if ($ValidateOnly) {
 
 while ($true) {
     if ([string]::IsNullOrWhiteSpace($ServerIP)) {
-        $ServerIP = Read-Host '폐쇄망 Gitea 서버의 최종 IP를 입력하세요 (기본 운영 IP: 10.29.43.66)'
+        $ServerIP = Read-Host '폐쇄망 Gitea 서버의 최종 IP를 입력하세요 (기본 운영 IP: 192.0.2.10)'
     }
 
     $parsedIP = $null

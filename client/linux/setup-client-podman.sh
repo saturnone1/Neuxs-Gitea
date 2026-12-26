@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Podman 을 쓰는 폐쇄망 리눅스 클라이언트 설정 (Rocky 9/10 기본 컨테이너 런타임)
 #
-#   sudo ./setup-client-podman.sh 10.10.10.50
+#   sudo ./setup-client-podman.sh 192.0.2.20
 #
 # Podman 은 daemon.json 대신 registries.conf 를 쓰고, 짧은 이름(redis:8)의
 # 검색 순서를 unqualified-search-registries 로 정한다.

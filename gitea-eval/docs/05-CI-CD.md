@@ -48,7 +48,7 @@ jobs:
 
 ```yaml
 env:
-  AIRGAP_REGISTRY: 10.29.43.66:14543
+  AIRGAP_REGISTRY: 192.0.2.10:14543
 
 steps:
   - uses: actions/checkout@v4

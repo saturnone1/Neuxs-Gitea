@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Position = 0)]
-    [string]$ServerIP = '10.29.43.66',
+    [string]$ServerIP = '192.0.2.10',
 
     [ValidateRange(1, 65535)]
     [int]$HarborPort = 14543

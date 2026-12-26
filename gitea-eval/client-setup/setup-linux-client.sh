@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-server_ip="${1:-10.29.43.66}"
+server_ip="${1:-192.0.2.10}"
 harbor_port="${2:-14543}"
 script_dir="$(cd "$(dirname "$0")" && pwd)"
 ca_source="${script_dir}/gitea-root-ca.crt"

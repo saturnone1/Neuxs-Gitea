@@ -2,7 +2,7 @@
   폐쇄망 Windows 클라이언트 설정
 
       관리자 PowerShell 에서:
-      .\setup-client.ps1 -NexusIp 10.10.10.50
+      .\setup-client.ps1 -NexusIp 192.0.2.20
 
   실행 후 아래가 "원본 명령 그대로" 동작한다.
       docker pull redis:8

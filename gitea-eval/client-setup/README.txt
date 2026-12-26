@@ -10,7 +10,7 @@ Docker를 사용하는 Windows PC:
 1. 관리자 PowerShell에서 다음을 실행합니다.
    .\setup-harbor-client.ps1
 2. Docker Desktop과 터미널을 다시 시작합니다.
-3. docker login 10.29.43.66:14543
+3. docker login 192.0.2.10:14543
 4. docker-mits3 pull mcr.microsoft.com/dotnet/sdk:10.0
 
 사내 이미지 업로드:
