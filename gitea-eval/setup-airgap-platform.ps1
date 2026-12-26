@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Position = 0)]
-    [string]$ServerIP = '192.0.2.11',
+    [string]$ServerIP = '192.0.2.10',
 
     [ValidateRange(1, 65535)]
     [int]$GiteaHttpsPort = 14500,

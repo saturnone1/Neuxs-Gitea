@@ -1,6 +1,6 @@
 # Gitea 사용법
 
-Gitea 주소는 `https://192.0.2.11:14500/`입니다. Git 저장소, 이슈, Pull Request, Actions와 언어 패키지를 한곳에서 운영합니다.
+Gitea 주소는 `https://192.0.2.10:14500/`입니다. Git 저장소, 이슈, Pull Request, Actions와 언어 패키지를 한곳에서 운영합니다.
 
 ## 로그인과 사용자 준비
 
@@ -30,7 +30,7 @@ git init
 git add .
 git commit -m "Initial commit"
 git branch -M main
-git remote add origin https://192.0.2.11:14500/mits3/my-project.git
+git remote add origin https://192.0.2.10:14500/mits3/my-project.git
 git push -u origin main
 ```
 
@@ -41,13 +41,13 @@ git push -u origin main
 HTTPS:
 
 ```powershell
-git clone https://192.0.2.11:14500/mits3/my-project.git
+git clone https://192.0.2.10:14500/mits3/my-project.git
 ```
 
 SSH:
 
 ```powershell
-git clone ssh://git@192.0.2.11:14522/mits3/my-project.git
+git clone ssh://git@192.0.2.10:14522/mits3/my-project.git
 ```
 
 SSH 사용 전 로컬 공개 키를 Gitea 사용자 설정 → SSH/GPG 키에 등록합니다.
@@ -84,7 +84,7 @@ git push -u origin feature/login
 사용자 `mits3`의 패키지는 다음 주소에서 확인합니다.
 
 ```text
-https://192.0.2.11:14500/mits3/-/packages
+https://192.0.2.10:14500/mits3/-/packages
 ```
 
 Gitea 패키지는 특정 Git 저장소가 아니라 사용자 또는 조직 같은 `소유자`에게 속합니다. 필요하면 패키지 설정에서 관련 Git 저장소를 연결할 수 있습니다. 현재 번들에 실제 데이터가 채워진 형식은 NuGet, npm, PyPI이며 다른 형식은 필요한 패키지를 별도로 반입한 뒤 사용합니다.

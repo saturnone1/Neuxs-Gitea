@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 폐쇄망 리눅스 클라이언트 설정
 #
-#   sudo ./setup-client.sh 192.0.2.10
+#   sudo ./setup-client.sh 192.0.2.20
 #
 # 실행 후에는 아래가 "원본 명령 그대로" 동작한다.
 #   docker pull redis:8

@@ -12,7 +12,7 @@ param(
     # "No matching version found" 로 실패하는 상태가 된다.
     # pypi / nuget 은 요청 시점에 인덱스를 생성하므로 병렬로 올려도 안전하다.
     [int]$Parallel = 8,
-    # 폐쇄망 Nexus 로 바로 올릴 때 지정한다. 예: -NexusUrl http://192.0.2.10:18081
+    # 폐쇄망 Nexus 로 바로 올릴 때 지정한다. 예: -NexusUrl http://192.0.2.20:18081
     [string]$NexusUrl = 'http://localhost:18081',
     [string]$FailLog = "$PSScriptRoot\upload-fail.txt"
 )

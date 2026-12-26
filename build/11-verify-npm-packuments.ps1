@@ -7,7 +7,7 @@ param(
     [string]$Dir = 'D:\nexus-build\npm',
     [string]$Base = 'http://localhost:18081/repository/npm-hosted',
     # 추가 반입분만 대조할 때: -Work D:\nexus-build\npm-per-react
-    # 폐쇄망 Nexus 를 볼 때:   -Base http://192.0.2.10:18081/repository/npm-hosted
+    # 폐쇄망 Nexus 를 볼 때:   -Base http://192.0.2.20:18081/repository/npm-hosted
     [string]$Work = 'D:\nexus-build\npm-per',
     [int]$Parallel = 10
 )

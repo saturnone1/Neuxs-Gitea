@@ -1,7 +1,7 @@
 # 07 - 반입 패키지 생성
 param(
-    [string]$DataDir = 'C:\path\to\file',
-    [string]$ComposeFile = 'C:\path\to\file',
+    [string]$DataDir = './nexus-data',
+    [string]$ComposeFile = './docker-compose.yml',
     [string]$OutRoot = 'D:\nexus-airgap-export',
     [int64]$PartSize = 3500MB,
     [switch]$SkipAirgapize
