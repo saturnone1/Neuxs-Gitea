@@ -41,6 +41,7 @@ flowchart LR
 Dry-run validation from an administrator PowerShell, then install with your server's address (the installer takes `-ServerIP`):
 
 ```powershell
+cd gitea-eval
 .\setup-airgap-platform.ps1 -ValidateOnly
 .\setup-airgap-platform.ps1 -ServerIP <your-server-ip> -OpenFirewall
 ```

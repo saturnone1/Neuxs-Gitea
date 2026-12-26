@@ -41,6 +41,7 @@ flowchart LR
 관리자 PowerShell에서 먼저 변경 없이 검사한 뒤, 서버 주소를 지정해 설치합니다(`-ServerIP`).
 
 ```powershell
+cd gitea-eval
 .\setup-airgap-platform.ps1 -ValidateOnly
 .\setup-airgap-platform.ps1 -ServerIP <서버-IP> -OpenFirewall
 ```
